@@ -164,6 +164,7 @@ h2{font-size:clamp(26px,3.5vw,38px);font-weight:900;line-height:1.42;margin:16px
 .coupon .cicon .ic{width:25px;height:25px;color:var(--gold)}
 .coupon h3{font-size:20px;font-weight:900;margin:18px 0 6px;line-height:1.5}
 .coupon .price{font-size:15px;font-weight:900;color:var(--red-soft);font-variant-numeric:tabular-nums}
+.coupon .price .ic{width:1.05em;height:1.05em;vertical-align:-.16em;margin:0 .12em}
 .coupon p{font-size:14px;color:var(--sub);margin-top:10px;line-height:1.85}
 .coupon.rain{background:linear-gradient(165deg,rgba(38,84,110,.35),transparent 62%),var(--panel)}
 .coupon.rain .cicon .ic{color:#8ec9e6}
@@ -439,6 +440,7 @@ footer p{max-width:74em}
 <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8.5 4 4 7l2 3.5L8 9.5V20h8V9.5l2 1L20 7l-4.5-3a3.6 3.6 0 0 1-7 0Z"/></symbol>
 <symbol id="i-seat" viewBox="0 0 24 24"><path d="M7 4v8h10V4M5.5 12.5h13a1.5 1.5 0 0 1 0 3h-13a1.5 1.5 0 0 1 0-3ZM8 15.5V20M16 15.5V20"/></symbol>
 <symbol id="i-motion" viewBox="0 0 24 24"><path d="M3 8c3-2.4 6-2.4 9 0s6 2.4 9 0M3 13c3-2.4 6-2.4 9 0s6 2.4 9 0M3 18c3-2.4 6-2.4 9 0s6 2.4 9 0"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13.5 5.5 20 12l-6.5 6.5"/></symbol>
 </defs></svg>
 
 <div class="bgfx" aria-hidden="true">
@@ -501,7 +503,7 @@ footer p{max-width:74em}
   <h2><span class="phr">お得なクーポン</span><span class="phr">発行中</span></h2>
   <p class="sub"><span class="phr">クーポンは全部で3種類。</span><span class="phr">条件に当てはまるものを</span><span class="phr">1つ選んで使えます</span><span class="phr">（併用不可）。</span></p>
   <div class="coupons">
-    <article class="coupon first"><p class="cicon"><svg class="ic" aria-hidden="true"><use href="#i-clover"/></svg></p><h3>初回1SET <span class="nw">¥2,000</span></h3><p class="price">通常 <span class="nw">¥3,600</span>（税サ込）→ <span class="nw">¥2,000</span></p><p>Instagramフォロー画面の提示で、初めての方は1SET目が2,000円に。「初ガルバ」でも安心の入口価格です。</p></article>
+    <article class="coupon first"><p class="cicon"><svg class="ic" aria-hidden="true"><use href="#i-clover"/></svg></p><h3>初回1SET <span class="nw">¥2,000</span></h3><p class="price">通常 <span class="nw">¥3,600</span>（税サ込）<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg> <span class="nw">¥2,000</span></p><p>Instagramフォロー画面の提示で、初めての方は1SET目が2,000円に。「初ガルバ」でも安心の入口価格です。</p></article>
     <article class="coupon early"><p class="cicon"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></p><h3><span class="phr">23時までの来店で</span><span class="phr">1SET <span class="nw">¥1,000</span>引き</span></h3><p class="price">SET料金から <span class="nw">−¥1,000</span></p><p>早めの乾杯がお得です。19時オープンなので、居酒屋の前の0次会にも、仕事帰りの一杯にも。</p></article>
     <article class="coupon rain"><p class="cicon"><svg class="ic" aria-hidden="true"><use href="#i-rain"/></svg></p><h3><span class="phr">雨の日クーポン</span><span class="phr">SET料金 <span class="nw">−¥1,000</span></span></h3><p class="price">SET料金から <span class="nw">−¥1,000</span></p><p>雨の日にご来店いただくと、クーポン画面の提示でSET料金から1,000円割引いたします。ご来店お待ちしております。</p></article>
   </div>
