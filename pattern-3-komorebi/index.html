@@ -416,6 +416,9 @@ button,a,select{text-wrap:balance}
 .fact-list b,.cast-data li span:last-child,.info-table td{text-wrap:pretty}
 :focus-visible{outline:2px solid var(--neon);outline-offset:2px}
 .ic-svg{width:1.15em;height:1.15em;flex:none;vertical-align:-.18em;display:inline-block}
+.stepper button,.cal-nav{display:inline-flex;align-items:center;justify-content:center}
+.stepper button .ic-svg{width:18px;height:18px}
+.cal-nav .ic-svg{width:20px;height:20px}
 .ic-gold{color:var(--gold)} .ic-red{color:var(--red-soft)} .ic-pink{color:#ff8fd0} .ic-green{color:var(--clover)}
 .hero-meta>span{display:inline-flex;align-items:center;gap:7px}
 .hero-meta .ic-svg{color:var(--gold-soft)}
@@ -938,6 +941,10 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
 <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
 <symbol id="i-party" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5.2 5.2 0 0 1 5.2 5.2c0 3.6-5.2 7.3-5.2 7.3s-5.2-3.7-5.2-7.3A5.2 5.2 0 0 1 12 3Z"/><path d="M10.8 17.5h2.4l-1.2 1.8-1.2-1.8ZM12 19.3c0 1.6-1.8 1.8-1.8 3.2"/></g></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L19.5 7"/></g></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5-7 7 7 7"/></g></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 5 7 7-7 7"/></g></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></g></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
 </defs></svg>
 <div class="bg-motion" id="bgMotion" aria-hidden="true">
   <div class="bg-blob bg-blob-a"></div><div class="bg-blob bg-blob-b"></div><div class="bg-blob bg-blob-c"></div>
@@ -1192,33 +1199,33 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
         <div class="calc-row">
           <span class="lbl">SET数（50分）</span>
           <span class="stepper">
-            <button type="button" id="setMinus" aria-label="SET数を減らす">−</button>
+            <button type="button" id="setMinus" aria-label="SET数を減らす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg></button>
             <output id="setOut">1 SET</output>
-            <button type="button" id="setPlus" aria-label="SET数を増やす">＋</button>
+            <button type="button" id="setPlus" aria-label="SET数を増やす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
           </span>
         </div>
         <div class="calc-row">
           <span class="lbl">延長（25分）</span>
           <span class="stepper">
-            <button type="button" id="extMinus" aria-label="延長を減らす">−</button>
+            <button type="button" id="extMinus" aria-label="延長を減らす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg></button>
             <output id="extOut">0 回</output>
-            <button type="button" id="extPlus" aria-label="延長を増やす">＋</button>
+            <button type="button" id="extPlus" aria-label="延長を増やす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
           </span>
         </div>
         <div class="calc-row">
           <span class="lbl">スタッフドリンク</span>
           <span class="stepper">
-            <button type="button" id="drinkMinus" aria-label="スタッフドリンクを減らす">−</button>
+            <button type="button" id="drinkMinus" aria-label="スタッフドリンクを減らす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg></button>
             <output id="drinkOut">0 杯</output>
-            <button type="button" id="drinkPlus" aria-label="スタッフドリンクを増やす">＋</button>
+            <button type="button" id="drinkPlus" aria-label="スタッフドリンクを増やす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
           </span>
         </div>
         <div class="calc-row">
           <span class="lbl">ダーツ</span>
           <span class="stepper">
-            <button type="button" id="dartMinus" aria-label="ダーツの回数を減らす">−</button>
+            <button type="button" id="dartMinus" aria-label="ダーツの回数を減らす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg></button>
             <output id="dartOut">0 回</output>
-            <button type="button" id="dartPlus" aria-label="ダーツの回数を増やす">＋</button>
+            <button type="button" id="dartPlus" aria-label="ダーツの回数を増やす"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
           </span>
         </div>
         <div class="calc-row">
@@ -1428,10 +1435,10 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
 
       <div class="cal">
         <div class="cal-head">
-          <button class="cal-nav" type="button" id="calPrev" aria-label="前の月">‹</button>
+          <button class="cal-nav" type="button" id="calPrev" aria-label="前の月"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-chevron-left"></use></svg></button>
           <h3 id="calTitle">—</h3>
           <span class="sp"></span>
-          <button class="cal-nav" type="button" id="calNext" aria-label="次の月">›</button>
+          <button class="cal-nav" type="button" id="calNext" aria-label="次の月"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-chevron-right"></use></svg></button>
         </div>
         <div class="cal-grid" id="calGrid"></div>
         <div class="cal-legend">
