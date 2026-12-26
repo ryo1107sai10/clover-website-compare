@@ -13,12 +13,12 @@
 <style>
 :root{
   /* rouge & noir — one palette, used sparingly */
-  --black:#0d0c0b; --ink:#121110; --panel:#161413; --panel2:#1b1917;
+  --black:#0d0c0b; --ink:#131110; --panel:#191614; --panel2:#1f1b18;
   --rouge:#c8102e; --rouge-bright:#e8324a; --rouge-deep:#6e0a1c;
-  --paper:#f2ede4; --muted:#b8b0a2; --faint:#8a8274;
+  --paper:#f4efe5; --muted:#cbc2b2; --faint:#a89d8b;
   --gold:#b9975b; --gold-soft:#d3ba8a; --pink:#e58bb0;
   --green:#4caf7d;
-  --line:rgba(242,237,228,.13); --line-soft:rgba(242,237,228,.07);
+  --line:rgba(242,237,228,.17); --line-soft:rgba(242,237,228,.1);
   --serif:"Marcellus","Times New Roman",serif;
   --mincho:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;
@@ -34,13 +34,15 @@ a{color:inherit}
 button{font-family:inherit;cursor:pointer;min-height:44px}
 ::selection{background:var(--rouge);color:#fff}
 :focus-visible{outline:1.5px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1180px;margin:0 auto;padding-left:clamp(20px,4.5vw,52px);padding-right:clamp(20px,4.5vw,52px)}
+.wrap{max-width:1220px;margin:0 auto;padding-left:clamp(20px,4.5vw,52px);padding-right:clamp(20px,4.5vw,52px)}
 
 /* natural Japanese line breaking, phone and desktop alike */
 body{word-break:auto-phrase;line-break:strict;overflow-wrap:break-word;text-wrap:pretty}
 h1,h2,h3,.hero-lead,.answer .big{text-wrap:balance}
 p,li,dd{text-wrap:pretty}
-.nb,.fact .v,.coupon .price,.pay .v,.sim-total .v,.price-table td,.status,.chip,.coupon .tag{white-space:nowrap}
+.nb,.coupon .price,.sim-total .v,.price-table td,.status,.coupon .tag{white-space:nowrap}
+.ph{display:inline-block}
+.handle{overflow-wrap:anywhere;word-break:break-all}
 .btn,.bottombar a{text-wrap:balance}
 h2,h3,.hero-lead{font-feature-settings:"palt" 1}
 .price-table td,.sim-total .v,.coupon .price,.pay .v,.fact .v{font-variant-numeric:tabular-nums}
@@ -107,7 +109,7 @@ nav.main a.recruit{color:#e8a7b8}
 /* hero — the red counter, editorially set */
 .hero{position:relative;padding-top:68px;background:#000}
 .hero-media{position:relative;overflow:hidden}
-.hero-media img{width:100%;height:min(84svh,800px);min-height:520px;object-fit:cover;object-position:center 58%;
+.hero-media img{width:100%;height:min(82svh,760px);min-height:540px;object-fit:cover;object-position:center 58%;
   filter:saturate(.92) contrast(1.04);animation:heroZoom 26s var(--ease) infinite alternate}
 @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.055)}}
 .hero-media::after{content:"";position:absolute;inset:0;background:
@@ -169,7 +171,7 @@ html.motion-off .hero-copy .wrap>*{animation:none}
 }
 
 /* sections — numbered, ruled, generously spaced */
-section{padding:clamp(72px,10vw,124px) 0}
+section{padding:clamp(64px,8.5vw,108px) 0}
 body{counter-reset:sec}
 .sec-head{margin-bottom:44px;counter-increment:sec}
 .sec-head .en{display:flex;align-items:center;gap:16px;font-family:var(--serif);letter-spacing:.4em;font-size:10.5px;color:var(--gold)}
@@ -177,7 +179,7 @@ body{counter-reset:sec}
 .sec-head .en::after{content:"";flex:1;height:1px;background:var(--line-soft)}
 .sec-head h2{font-family:var(--mincho);font-weight:700;font-size:clamp(28px,4.6vw,42px);line-height:1.55;letter-spacing:.03em;margin-top:18px;color:#fff}
 .sec-head h2 .red{color:var(--rouge-bright)}
-.sec-lead{color:var(--muted);max-width:680px;margin-top:16px;font-size:14.5px;line-height:2.05}
+.sec-lead{color:var(--muted);max-width:680px;margin-top:16px;font-size:15px;line-height:2.05}
 .src{font-size:11.5px;color:var(--faint);margin-top:20px;line-height:1.9}
 .src a{color:var(--muted);text-underline-offset:3px}
 
@@ -189,7 +191,7 @@ body{counter-reset:sec}
 .tonight{background:var(--ink);border-block:1px solid var(--line-soft)}
 .check-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:stretch}
 @media(max-width:820px){.check-grid{grid-template-columns:1fr}}
-.panel{background:var(--panel);border:1px solid var(--line-soft);border-radius:4px;padding:clamp(26px,3.4vw,38px)}
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line-soft);border-radius:4px;padding:clamp(26px,3.4vw,38px)}
 .panel h3{font-family:var(--mincho);font-weight:700;font-size:19px;letter-spacing:.03em;margin-bottom:8px;color:#fff}
 .panel p{color:var(--muted);font-size:13.5px;line-height:1.95}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -273,7 +275,7 @@ body{counter-reset:sec}
 .cast{border-radius:4px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--panel);
   border:1px solid var(--line-soft);color:var(--paper);transition:border-color .5s var(--ease)}
 .cast:hover{border-color:rgba(185,151,91,.5)}
-.cast-photo{position:relative;aspect-ratio:3/3.35;background:#0a0908;overflow:hidden;flex:none}
+.cast-photo{position:relative;aspect-ratio:4/3.7;background:#0a0908;overflow:hidden;flex:none}
 .cast-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:saturate(.94);
   transition:transform 1.1s var(--ease)}
 .cast:hover .cast-photo img{transform:scale(1.045)}
@@ -298,7 +300,7 @@ body.noimg .noimage{display:grid}
 .cast dl{margin-top:16px;font-size:13px}
 .cast dl div{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line-soft)}
 .cast dl div:last-child{border-bottom:0}
-.cast dt{flex:none;width:6.2em;font-weight:700;color:var(--faint);font-size:12px;letter-spacing:.08em;padding-top:2px}
+.cast dt{flex:none;width:7.2em;font-weight:700;color:var(--faint);font-size:12px;letter-spacing:.03em;padding-top:2px;white-space:nowrap}
 .cast dd{color:var(--paper)}
 .cast .cta{margin-top:auto;padding-top:18px;font-family:var(--mincho);font-weight:600;font-size:14px;color:#e8a7b8}
 .cast-note{margin-top:24px;font-size:12.5px;color:var(--muted);line-height:2;max-width:880px}
@@ -401,12 +403,47 @@ footer p{margin-top:10px;max-width:900px}
 .bottombar a.hot small{color:#ffd6db}
 @media(min-width:861px){.bottombar{display:none}body{padding-bottom:0}}
 
+
+/* review pass: phrase-level breaks, mobile header, filled desktop width */
+.chip{max-width:100%}
+.answer .big,.coupon h3,.panel h3,.play h3,.event-list b,.route b,.terms b{word-break:auto-phrase}
+footer .foot-links{display:flex;flex-wrap:wrap;gap:6px 26px}
+footer .foot-links a{white-space:nowrap}
+@media(min-width:1024px){
+  section:not(.neon-sec) .sec-head{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+    column-gap:72px;align-items:end}
+  section:not(.neon-sec) .sec-head .en{grid-column:1/-1}
+  section:not(.neon-sec) .sec-lead{margin-top:0;max-width:none;padding-bottom:8px}
+  footer .wrap{display:block}
+  footer p{max-width:980px}
+}
+@media(max-width:640px){
+  header .status{display:none}
+  .hero-media img{height:88svh;min-height:580px}
+  .hero-lead{font-size:17.5px;letter-spacing:.02em;line-height:1.9}
+  .hero-sub{font-size:13px}
+  .fact .v{font-size:13.5px}
+  .chip{font-size:13px;padding:10px 14px;white-space:normal;text-align:left}
+  .answer .big{font-size:18.5px}
+  .tonight-list li{flex-direction:column;gap:3px}
+  .tonight-list .v{text-align:left}
+  .cast dl div{flex-direction:column;gap:1px}
+  .cast dt{width:auto}
+  .neon-grid img{height:400px}
+  .btn-row .btn{flex:1 1 100%;justify-content:center;text-align:center}
+  .faq summary{font-size:15.5px;padding-right:36px}
+  .faq details p{padding-left:2px}
+  .sim-toggle{align-items:flex-start;line-height:1.8}
+  .sim-toggle input{margin-top:4px}
+  .bottombar a{font-size:12.5px}
+}
+@media(prefers-reduced-motion:reduce){.bgfx .leaf{animation:none;opacity:0}}
+
+@media(max-width:640px){.fact.stack .v .ph{display:block}.fact.stack .sep{display:none}}
 /* desktop (Web) layout — use the width, keep the phone layout untouched */
 @media(min-width:1024px){
   .sec-head h2{font-size:44px}
   .faq details p{font-size:14.5px}
-  footer .wrap{display:grid;grid-template-columns:1.2fr 1fr;column-gap:64px}
-  footer .flogo{grid-column:1/-1}
 }
 @media(max-width:640px){
   .hd{gap:10px}
@@ -459,13 +496,13 @@ footer p{margin-top:10px;max-width:900px}
     <div class="hero-copy"><div class="wrap">
       <p class="girls">GIRLS BAR</p>
       <h1>CL<span class="o" aria-hidden="true"><svg viewBox="0 0 100 100"><g fill="#c9a258"><path d="M50 48 C38 48 30 40 30 30 C30 20 38 14 46 18 C50 20 50 26 50 48Z"/><path d="M52 48 C52 26 52 20 56 18 C64 14 72 20 72 30 C72 40 64 48 52 48Z"/><path d="M48 52 C36 52 28 60 28 69 C28 79 37 84 44 80 C48 78 48 72 48 52Z"/><path d="M54 52 C54 72 54 78 58 80 C65 84 74 79 74 69 C74 60 66 52 54 52Z"/></g><path d="M51 56 Q56 78 70 88" stroke="#c9a258" stroke-width="6" fill="none" stroke-linecap="round"/></svg></span>VER</h1>
-      <p class="hero-lead">溝の口で<span class="red">気軽に</span>楽しめるガールズバー<svg class="ic fill gold" aria-hidden="true"><use href="#i-clover"/></svg><br>日々のストレスを忘れて、赤いスツールで乾杯</p>
+      <p class="hero-lead"><span class="ph">溝の口で<span class="red">気軽に</span></span><span class="ph">楽しめるガールズバー</span><br><span class="ph">日々のストレスを忘れて、</span><span class="ph">赤いスツールで乾杯</span></p>
       <p class="hero-sub">赤と黒を基調とした店内はカウンターが2つのエリアに分かれていて、お一人様でも団体様でも気兼ねなくお過ごしいただける空間です。飲み放題メニューが豊富で、カラオケもダーツも。あなたに合った楽しみ方ができちゃいます。</p>
       <div class="hero-facts">
-        <div class="fact hot"><span class="k">初回クーポン</span><span class="v">1SET ¥2,000</span></div>
-        <div class="fact"><span class="k">アクセス</span><span class="v">溝の口駅北口 徒歩3分</span></div>
-        <div class="fact"><span class="k">営業時間</span><span class="v">19:00〜LAST・月曜定休</span></div>
-        <div class="fact"><span class="k">遊び</span><span class="v">カラオケ無料・ダーツ¥100</span></div>
+        <div class="fact hot"><span class="k">初回クーポン</span><span class="v"><span class="nb">1SET ¥2,000</span></span></div>
+        <div class="fact"><span class="k">アクセス</span><span class="v"><span class="ph">溝の口駅北口</span> <span class="ph">徒歩3分</span></span></div>
+        <div class="fact"><span class="k">営業時間</span><span class="v"><span class="ph">19:00〜LAST</span><span class="ph">・月曜定休</span></span></div>
+        <div class="fact stack"><span class="k">遊び</span><span class="v"><span class="ph">カラオケ無料</span><span class="sep">・</span><span class="ph">ダーツ¥100</span></span></div>
       </div>
       <p class="hero-note">※画像は店舗写真をもとにしたイラストです。実際の店内写真はポケパラ・Instagramでご覧いただけます。</p>
     </div></div>
@@ -481,12 +518,12 @@ footer p{margin-top:10px;max-width:900px}
 <section class="tonight" id="tonight"><div class="wrap">
   <div class="sec-head">
     <p class="en">TONIGHT</p>
-    <h2>今夜、<span class="red">いくらで</span>入れる？</h2>
+    <h2><span class="ph">今夜、</span><span class="ph"><span class="red">いくらで</span>入れる？</span></h2>
     <p class="sec-lead">CLOVERは「初めての人」をいちばん大事にしているお店です。あてはまるものを選ぶと、今夜使えるお得な入り方が分かります。</p>
   </div>
   <div class="check-grid">
     <div class="panel">
-      <h3>あなたはどれにあてはまりますか？</h3>
+      <h3><span class="ph">あなたはどれに</span><span class="ph">あてはまりますか？</span></h3>
       <p>複数選べます。クーポンは併用できないので、いちばんお得な1枚をおすすめします。</p>
       <div class="chips" id="checker">
         <button class="chip" type="button" data-k="first" aria-pressed="false">はじめての来店</button>
@@ -495,7 +532,7 @@ footer p{margin-top:10px;max-width:900px}
         <button class="chip" type="button" data-k="insta" aria-pressed="false">Instagramをフォローできる</button>
       </div>
       <div class="answer" id="answer" aria-live="polite">
-        <p class="big">通常は 1SET（50分）飲み放題 <b>¥3,000</b>＋税10%・サービス10%</p>
+        <p class="big"><span class="ph">通常は</span> <span class="ph">1SET（50分）飲み放題</span> <span class="ph"><b>¥3,000</b>＋税10%・サービス10%</span></p>
         <small>税・サービス込みでは ¥3,600 です。あてはまるものを選ぶとクーポン適用後の目安が出ます。</small>
       </div>
     </div>
@@ -503,9 +540,9 @@ footer p{margin-top:10px;max-width:900px}
       <h3>今夜のCLOVER</h3>
       <ul class="tonight-list">
         <li><span class="k">営業</span><span class="v" id="tonightOpen">19:00〜LAST<small>月曜定休</small></span></li>
-        <li><span class="k">キャスト</span><span class="v">在籍40名以上<small>平日15人以上・週末20人以上が出勤（店舗発表）</small></span></li>
-        <li><span class="k">席</span><span class="v">カウンター23席<small>2つのエリアに分かれています</small></span></li>
-        <li><span class="k">混み具合の目安</span><span class="v">21時ごろ満席・23時ごろ落ち着く<small>口コミでの声です。日によって変わります</small></span></li>
+        <li><span class="k">キャスト</span><span class="v"><span class="nb">在籍40名以上</span><small>平日15人以上・週末20人以上が出勤（店舗発表）</small></span></li>
+        <li><span class="k">席</span><span class="v"><span class="nb">カウンター23席</span><small>2つのエリアに分かれています</small></span></li>
+        <li><span class="k">混み具合の目安</span><span class="v"><span class="ph">21時ごろ満席</span><span class="ph">・23時ごろ落ち着く</span><small>口コミでの声です。日によって変わります</small></span></li>
         <li><span class="k">服装</span><span class="v">キャストは私服<small>気取らない雰囲気のお店です</small></span></li>
       </ul>
     </div>
@@ -516,31 +553,31 @@ footer p{margin-top:10px;max-width:900px}
 <section id="coupon"><div class="wrap">
   <div class="sec-head">
     <p class="en">COUPON</p>
-    <h2>お得なクーポン<span class="red">発行中</span><svg class="ic red" aria-hidden="true"><use href="#i-ticket"/></svg></h2>
-    <p class="sec-lead">「皆様のご来店お待ちしております」<svg class="ic pink" aria-hidden="true"><use href="#i-heart"/></svg>——CLOVERの入口は、まずクーポンから。使えるのは1回の来店につき1枚です。</p>
+    <h2><span class="ph">お得なクーポン</span><span class="ph"><span class="red">発行中</span></span></h2>
+    <p class="sec-lead"><span class="ph">「皆様のご来店お待ちしております」</span>——<span class="ph">CLOVERの入口は、</span><span class="ph">まずクーポンから。</span><span class="ph">使えるのは</span><span class="ph">1回の来店につき1枚です。</span></p>
   </div>
   <div class="coupon-grid">
     <article class="coupon main">
       <span class="tag">Instagramフォローで</span>
-      <h3>フォロー画面の提示で<br>初回1SET</h3>
+      <h3><span class="ph">フォロー画面の提示で</span><span class="ph">初回1SET</span></h3>
       <p class="price">¥2,000 <small>／ 50分飲み放題</small></p>
-      <p>公式Instagram <b>@mizonokuchi.clover</b> をフォローして、画面を見せるだけ。キャスト紹介やイベント情報もここでチェックできます。</p>
+      <p>公式Instagram <b class="handle">@mizonokuchi.clover</b> をフォローして、画面を見せるだけ。キャスト紹介やイベント情報もここでチェックできます。</p>
     </article>
     <article class="coupon">
       <span class="tag"><svg class="ic " aria-hidden="true"><use href="#i-clock"/></svg>23時まで</span>
-      <h3>23時までのご来店で<br>1SETが</h3>
+      <h3><span class="ph">23時までのご来店で</span><span class="ph">1SETが</span></h3>
       <p class="price">¥1,000引き</p>
       <p>早い時間は比較的ゆったり。21時ごろは混み合うこともあるので、初めての方は早めの時間がおすすめです。</p>
     </article>
     <article class="coupon">
       <span class="tag"><svg class="ic " aria-hidden="true"><use href="#i-rain"/></svg>雨の日</span>
-      <h3>雨の日にご来店で<br>SET料金から</h3>
+      <h3><span class="ph">雨の日にご来店で</span><span class="ph">SET料金から</span></h3>
       <p class="price">¥1,000引き</p>
       <p>「雨の日にご来店いただくと、クーポン画面ご提示でSET料金から1,000円割引いたします」——雨の日こそ、駅近のCLOVERへ。</p>
     </article>
     <article class="coupon">
       <span class="tag"><svg class="ic " aria-hidden="true"><use href="#i-calendar"/></svg>月・火限定</span>
-      <h3>【月火限定】<br>初回1SET</h3>
+      <h3><span class="ph">【月火限定】</span><span class="ph">初回1SET</span></h3>
       <p class="price">¥2,000</p>
       <p>週のはじめは静かに飲みたい方へ。</p>
       <p class="warn">※店舗情報では月曜定休のため、月曜の扱いは現在店舗に確認中です。火曜は通常どおりご利用いただけます。</p>
@@ -552,7 +589,7 @@ footer p{margin-top:10px;max-width:900px}
 <section class="system" id="system"><div class="wrap">
   <div class="sec-head">
     <p class="en">SYSTEM</p>
-    <h2>料金は、<span class="red">総額</span>で分かります</h2>
+    <h2><span class="ph">料金は、</span><span class="ph"><span class="red">総額</span>で分かります</span></h2>
     <p class="sec-lead">1SET 50分飲み放題。税10%・サービス10%を足した総額まで、ここで計算できます。延長するかどうかは、その都度決められます。</p>
   </div>
   <div class="sys-grid">
@@ -584,7 +621,7 @@ footer p{margin-top:10px;max-width:900px}
         <span class="stepper"><button type="button" data-sim="drink" data-d="-1" aria-label="ドリンクを減らす">−</button><output id="sim-drink">0杯</output><button type="button" data-sim="drink" data-d="1" aria-label="ドリンクを増やす">＋</button></span></div>
       <div class="sim-row"><span class="lab">ダーツ<small>¥100／回</small></span>
         <span class="stepper"><button type="button" data-sim="darts" data-d="-1" aria-label="ダーツを減らす">−</button><output id="sim-darts">0回</output><button type="button" data-sim="darts" data-d="1" aria-label="ダーツを増やす">＋</button></span></div>
-      <label class="sim-toggle"><input type="checkbox" id="sim-coupon"> 初回クーポンを使う（1SET ¥2,000／人で計算）</label>
+      <label class="sim-toggle"><input type="checkbox" id="sim-coupon"> <span><span class="ph">初回クーポンを使う</span><span class="ph">（1SET ¥2,000／人で計算）</span></span></label>
       <div class="sim-total"><span class="k">総額の目安（税10%・サ10%込）</span><span class="v" id="sim-total">¥3,600</span>
         <small id="sim-detail">1SET ¥3,000 × 1人 ＋ 税・サービス20%</small></div>
     </div>
@@ -594,7 +631,7 @@ footer p{margin-top:10px;max-width:900px}
 <section id="cast"><div class="wrap">
   <div class="sec-head">
     <p class="en">CAST PROFILE</p>
-    <h2>お気に入りのキャストが<span class="red">見つかる場所</span><svg class="ic fill gold" aria-hidden="true"><use href="#i-clover"/></svg></h2>
+    <h2><span class="ph">お気に入りのキャストが</span><span class="ph"><span class="red">見つかる場所</span></span></h2>
     <p class="sec-lead">「癒しも、楽しさも。」在籍40名以上、平日でも15人以上・週末なら20人以上がお待ちしています。Instagramのキャスト紹介カードの形式で、一部をご紹介します。</p>
   </div>
   <div class="cast-tools">
@@ -614,7 +651,7 @@ footer p{margin-top:10px;max-width:900px}
     <div>
       <div class="sec-head" style="margin-bottom:14px">
         <p class="en">EVENT</p>
-        <h2>店内のネオンは、<span style="color:#e58bb0">これひとつ</span>。</h2>
+        <h2><span class="ph">店内のネオンは、</span><span class="ph"><span style="color:#e58bb0">これひとつ</span>。</span></h2>
         <p class="sec-lead">「Good Vibes Only」——良い空気だけ、という意味のピンクのネオンが店内の目印です。CLOVERのもうひとつの目印は、季節ごとのコスプレイベント。いつ来ても「今日はどんな日？」があります。</p>
       </div>
       <ul class="event-list">
@@ -633,15 +670,15 @@ footer p{margin-top:10px;max-width:900px}
 <section id="play"><div class="wrap">
   <div class="sec-head">
     <p class="en">HOW TO PLAY</p>
-    <h2>飲むだけじゃ、<span class="red">終わらない</span>。</h2>
+    <h2><span class="ph">飲むだけじゃ、</span><span class="ph"><span class="red">終わらない</span>。</span></h2>
     <p class="sec-lead">「ちょっと飲みたいなって時や、お友達と盛り上がりたい時はぜひクローバーにお越しください！」</p>
   </div>
   <div class="play-grid">
-    <article class="play"><p class="icon" aria-hidden="true"><svg class="ic " aria-hidden="true"><use href="#i-mic"/></svg></p><h3>カラオケ<span class="red">無料</span></h3>
+    <article class="play"><p class="icon" aria-hidden="true"><svg class="ic " aria-hidden="true"><use href="#i-mic"/></svg></p><h3><span class="ph">カラオケ<span class="red">無料</span></span></h3>
       <p>歌いたい放題という口コミも。壁のテレビを眺めながら、みんなで盛り上がれるのがカウンター23席・2ブロックの広さです。</p></article>
-    <article class="play"><p class="icon" aria-hidden="true"><svg class="ic " aria-hidden="true"><use href="#i-target"/></svg></p><h3>ダーツ<span class="red">1回¥100</span></h3>
+    <article class="play"><p class="icon" aria-hidden="true"><svg class="ic " aria-hidden="true"><use href="#i-target"/></svg></p><h3><span class="ph">ダーツ</span><span class="ph"><span class="red">1回¥100</span></span></h3>
       <p>100円で1ゲーム。キャストと勝負したり、友達同士で対戦したり。飲み放題と合わせて、2軒目の遊び場にぴったりです。</p></article>
-    <article class="play"><p class="icon" aria-hidden="true"><svg class="ic fill" aria-hidden="true"><use href="#i-clover"/></svg></p><h3>私服のキャストと<span class="red">気軽に</span></h3>
+    <article class="play"><p class="icon" aria-hidden="true"><svg class="ic fill" aria-hidden="true"><use href="#i-clover"/></svg></p><h3><span class="ph">私服のキャストと</span><span class="ph"><span class="red">気軽に</span></span></h3>
       <p>制服ではなく私服でお迎えするので、肩の力を抜いて話せます。「初ガルバ」「初めてのガルバ」という口コミが並ぶ、初めての方の入り口です。</p></article>
   </div>
 </div></section>
@@ -649,26 +686,26 @@ footer p{margin-top:10px;max-width:900px}
 <section class="access" id="access"><div class="wrap">
   <div class="sec-head">
     <p class="en">ACCESS</p>
-    <h2>溝の口駅北口から、<span class="red">徒歩3分</span>。</h2>
+    <h2><span class="ph">溝の口駅北口から、</span><span class="ph"><span class="red">徒歩3分</span>。</span></h2>
   </div>
   <div class="access-grid">
     <div class="panel">
       <h3>行き方</h3>
       <ol class="route">
-        <li><span class="n">1</span><div><b>溝の口駅（東急田園都市線）／武蔵溝ノ口駅（JR南武線）</b><p>北口から出ます。</p></div></li>
-        <li><span class="n">2</span><div><b>徒歩3分で益美家ビルへ</b><p>川崎市高津区溝口1-8-13 益美家ビル2F。同じビルの上の階にもお店が入っているので、階数をお間違えなく。</p></div></li>
-        <li><span class="n">3</span><div><b>2Fの扉を開けたら、赤いスツールの列</b><p>19:00〜LAST、月曜定休。混み具合が気になる方は、お電話でどうぞ。</p></div></li>
+        <li><span class="n">1</span><div><b><span class="ph">溝の口駅（東急田園都市線）</span><span class="ph">／武蔵溝ノ口駅（JR南武線）</span></b><p>北口から出ます。</p></div></li>
+        <li><span class="n">2</span><div><b><span class="ph">徒歩3分で</span><span class="ph">益美家ビルへ</span></b><p>川崎市高津区溝口1-8-13 益美家ビル2F。同じビルの上の階にもお店が入っているので、階数をお間違えなく。</p></div></li>
+        <li><span class="n">3</span><div><b><span class="ph">2Fの扉を開けたら、</span><span class="ph">赤いスツールの列</span></b><p>19:00〜LAST、月曜定休。混み具合が気になる方は、お電話でどうぞ。</p></div></li>
       </ol>
       <p class="src">徒歩分数はポケパラ表記（他サイトでは徒歩4分表記もあります）。</p>
     </div>
     <div class="panel">
       <h3>店舗情報</h3>
       <ul class="tonight-list">
-        <li><span class="k">店名</span><span class="v">GIRLS BAR CLOVER（クローバー）</span></li>
+        <li><span class="k">店名</span><span class="v"><span class="ph">GIRLS BAR CLOVER</span><span class="ph">（クローバー）</span></span></li>
         <li><span class="k">住所</span><span class="v">川崎市高津区溝口1-8-13<small>益美家ビル2F</small></span></li>
         <li><span class="k">営業時間</span><span class="v">19:00〜LAST<small>月曜定休</small></span></li>
         <li><span class="k">電話</span><span class="v"><a href="tel:07077934528">070-7793-4528</a></span></li>
-        <li><span class="k">席数</span><span class="v">カウンター23席（2ブロック）</span></li>
+        <li><span class="k">席数</span><span class="v"><span class="ph">カウンター23席</span><span class="ph">（2ブロック）</span></span></li>
         <li><span class="k">オープン</span><span class="v">2024年7月下旬</span></li>
       </ul>
       <div class="btn-row">
@@ -683,14 +720,14 @@ footer p{margin-top:10px;max-width:900px}
 <section class="recruit-sec" id="recruit"><div class="wrap">
   <div class="sec-head">
     <p class="en">RECRUIT</p>
-    <h2>一緒に働いてくれる女の子、<span class="red">大募集中</span><svg class="ic gold" aria-hidden="true"><use href="#i-sparkle"/></svg></h2>
+    <h2><span class="ph">一緒に働いてくれる</span><span class="ph">女の子、</span><span class="ph"><span class="red">大募集中</span></span></h2>
     <p class="sec-lead">「溝の口で気軽に楽しくガッツリ稼ぎたい女の子はここで決まり」Web面接OK。完全カウンター越しのお仕事なので、ナイトワーク未経験でも安心です。ノルマ・ペナルティ、待機カット・早上げもありません。</p>
   </div>
   <div class="pay">
     <div><span class="k">体入時給</span><p class="v">¥5,000〜</p></div>
     <div><span class="k">入店時給</span><p class="v">¥3,500〜</p></div>
-    <div><span class="k">未経験でも保証</span><p class="v">時給¥3,000以上</p></div>
-    <div><span class="k">お給料</span><p class="v">全額日払いOK</p></div>
+    <div><span class="k">未経験でも保証</span><p class="v"><span class="ph">時給¥3,000以上</span></p></div>
+    <div><span class="k">お給料</span><p class="v"><span class="ph">全額日払いOK</span></p></div>
   </div>
   <ul class="terms">
     <li><b>私服でOK</b>制服はありません。髪色・ネイル・ピアス自由、タトゥーOK。</li>
@@ -710,7 +747,7 @@ footer p{margin-top:10px;max-width:900px}
 <section class="faq" id="faq"><div class="wrap">
   <div class="sec-head">
     <p class="en">FAQ</p>
-    <h2>はじめての方の<span class="red">質問</span></h2>
+    <h2><span class="ph">はじめての方の</span><span class="ph"><span class="red">質問</span></span></h2>
   </div>
   <details><summary>ガールズバーが初めてでも大丈夫ですか？</summary>
     <p>大丈夫です。口コミにも「初ガルバ」「初めてのガルバ」という声が並んでいます。カウンター越しで、私服のキャストと気軽に話せるお店です。まずは初回クーポンで1SET（50分）からどうぞ。</p></details>
@@ -728,8 +765,8 @@ footer p{margin-top:10px;max-width:900px}
 
 <footer><div class="wrap">
   <p class="flogo">GIRLS BAR CLOVER</p>
-  <p>川崎市高津区溝口1-8-13 益美家ビル2F／溝の口駅北口徒歩3分／19:00〜LAST・月曜定休／<a href="tel:07077934528">070-7793-4528</a></p>
-  <p><a href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">Instagram @mizonokuchi.clover</a>　<a href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">ポケパラ店舗ページ</a>　<a href="https://www.pokepara-tainew.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">ポケパラ体入ページ</a></p>
+  <p><span class="ph">川崎市高津区溝口1-8-13 益美家ビル2F</span><span class="ph">／溝の口駅北口徒歩3分</span><span class="ph">／19:00〜LAST・月曜定休</span><span class="ph">／</span><a class="nb" href="tel:07077934528">070-7793-4528</a></p>
+  <p class="foot-links"><a href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">Instagram @mizonokuchi.clover</a>　<a href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">ポケパラ店舗ページ</a>　<a href="https://www.pokepara-tainew.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">ポケパラ体入ページ</a></p>
   <p>掲載情報は2026年12月26日にポケパラ・Instagramで確認した内容です。月曜営業の可否、在籍キャスト数（掲載サイトにより40名以上／22名と表記が異なります）、徒歩分数（3分／4分）など、媒体間で食い違う項目は店舗確認後に統一します。店内・ネオンの画像は店舗写真をもとにしたイラストです。</p>
   <p>20歳未満の方への酒類の提供はいたしません。飲酒運転は法律で禁止されています。</p>
   <p>デザイン案 パターン1「ルージュ・ノワール」——黒いカウンターと赤いスツールの列、白いセリフのロゴ、ひとつだけのピンクのネオン。</p>
@@ -769,7 +806,7 @@ footer p{margin-top:10px;max-width:900px}
   function renderAnswer(){
     var day=new Date().getDay();
     if(day===1){
-      answer.innerHTML='<p class="big">今日は<b>月曜定休日</b>です。火曜19:00にお待ちしています</p>'+
+      answer.innerHTML='<p class="big"><span class="ph">今日は<b>月曜定休日</b>です。</span><span class="ph">火曜19:00に</span><span class="ph">お待ちしています</span></p>'+
         '<small>「月・火限定クーポン」の月曜の扱いは店舗確認中のため、確実なのは火曜のご来店です。</small>';
       return;
     }
@@ -779,12 +816,12 @@ footer p{margin-top:10px;max-width:900px}
     if(state.early) opts.push({price:2000,label:"23時までのご来店で1SET ¥1,000引き"});
     if(state.rain) opts.push({price:2000,label:"雨の日クーポンでSET料金から¥1,000引き"});
     if(!opts.length){
-      answer.innerHTML='<p class="big">通常は 1SET（50分）飲み放題 <b>¥3,000</b>＋税10%・サービス10%</p>'+
+      answer.innerHTML='<p class="big"><span class="ph">通常は</span> <span class="ph">1SET（50分）飲み放題</span> <span class="ph"><b>¥3,000</b>＋税10%・サービス10%</span></p>'+
         '<small>税・サービス込みでは ¥3,600 です。あてはまるものを選ぶとクーポン適用後の目安が出ます。</small>';
       return;
     }
     var best=opts[0];
-    answer.innerHTML='<p class="big">'+best.label+' → <b>'+yen(best.price)+'</b> で入れます</p>'+
+    answer.innerHTML='<p class="big">'+best.label+' <span class="ph">→ <b>'+yen(best.price)+'</b> で入れます</span></p>'+
       '<small>クーポンは1回の来店につき1枚・併用不可・初回の方のみ・混雑時は不可の場合があります。税・サービス料の扱いは来店時にご確認ください。'+
       (opts.length>1?"（他にも使えるクーポンがありますが、割引額は同じです）":"")+'</small>';
   }
@@ -824,7 +861,7 @@ footer p{margin-top:10px;max-width:900px}
       '<div class="cast-photo">'+photo+noImage+'</div>'+
       '<div class="cast-body"><p class="profile-tag">CAST PROFILE</p>'+
       "<h3>"+c.name+"</h3><p class=\"romaji\">"+c.romaji+"</p><dl>"+rows+"</dl>"+
-      '<p class="cta">今夜は'+c.name+'さんと乾杯しませんか？</p></div></article>';
+      '<p class="cta"><span class="ph">今夜は'+c.name+'さんと</span><span class="ph">乾杯しませんか？</span></p></div></article>';
   }).join("");
   /* unregistered-photo cards always show NO IMAGE, demo toggle or not */
   document.querySelectorAll(".cast.noimg-card .noimage").forEach(function(el){el.style.display="grid";});
