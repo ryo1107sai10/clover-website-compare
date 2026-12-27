@@ -117,9 +117,19 @@
   .logo .name{font-family:var(--logo);font-weight:600;font-size:34px;letter-spacing:.045em;line-height:1;
     color:#fff;display:flex;align-items:center}
   /* the O is the letterform itself; the gold emblem sits in its counter,
-     about half the cap height, as in the store logo */
+     about half the cap height, as in the store logo.
+     Centring is calibrated to the Cormorant Garamond glyph itself, not
+     the span: the span is wider than the O ink by the .045em
+     letter-spacing trailing the letter (emblem shifts left by half of
+     it), and the O's ink centre sits .018em below the 49% line-box
+     position. Verified by rendering the real font at 200px: the old
+     50%/49% sat +.022em right and -.018em up; these offsets land it
+     dead centre at header, NO IMAGE and footer sizes. Do not
+     "simplify" back to 50%/49%, and do not recalibrate against a
+     fallback serif — its metrics differ and it reads high there. */
   .logo .o,.foot-logo .o,.ni-name .o{position:relative;display:inline-block;line-height:1;margin:0 .015em}
-  .logo .o img,.foot-logo .o img,.ni-name .o img{position:absolute;left:50%;top:49%;
+  .logo .o img,.foot-logo .o img,.ni-name .o img{position:absolute;
+    left:calc(50% - .023em);top:calc(49% + .018em);
     transform:translate(-50%,-50%);width:.34em;height:auto;pointer-events:none}
   nav.main{display:flex;gap:2px;align-items:center}
   nav.main a{position:relative;text-decoration:none;font-weight:700;font-size:13.5px;letter-spacing:.05em;
