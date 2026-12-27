@@ -4,8 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
-<title>GIRLS BAR CLOVER｜溝の口 — パターン3 こもれび（再構築版）</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101010'/%3E%3Cg fill='none' stroke='%23c9a24b' stroke-width='3.4' stroke-linecap='round'%3E%3Ccircle cx='32' cy='20' r='9'/%3E%3Ccircle cx='20' cy='32' r='9'/%3E%3Ccircle cx='44' cy='32' r='9'/%3E%3Ccircle cx='32' cy='44' r='9'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#101010">
+<title>GIRLS BAR CLOVER｜溝の口駅北口徒歩3分のガールズバー</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GIRLS BAR CLOVER">
+<meta property="og:title" content="GIRLS BAR CLOVER｜溝の口">
+<meta property="og:description" content="溝の口駅北口徒歩3分、カウンター23席。1SET 50分 税・サービス込¥3,600、初回1SET ¥2,000クーポン。カラオケ無料・ダーツ¥100。19:00–LAST。">
+<meta property="og:url" content="https://ryo1107sai10.github.io/clover-website-compare/pattern-3-komorebi/">
+<meta property="og:image" content="https://ryo1107sai10.github.io/clover-website-compare/pattern-3-komorebi/assets/hero.webp">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GIRLS BAR CLOVER｜溝の口">
+<meta name="twitter:description" content="溝の口駅北口徒歩3分、カウンター23席。初回1SET ¥2,000クーポン。カラオケ無料・ダーツ¥100。">
+<meta name="twitter:image" content="https://ryo1107sai10.github.io/clover-website-compare/pattern-3-komorebi/assets/hero.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"GIRLS BAR CLOVER","description":"溝の口駅北口徒歩3分、カウンター23席のガールズバー。カラオケ無料、ダーツ¥100。","url":"https://ryo1107sai10.github.io/clover-website-compare/pattern-3-komorebi/","image":"https://ryo1107sai10.github.io/clover-website-compare/pattern-3-komorebi/assets/hero.webp","priceRange":"¥2,000-¥3,600","currenciesAccepted":"JPY","paymentAccepted":"Cash, Credit Card","address":{"@type":"PostalAddress","addressLocality":"川崎市高津区","addressRegion":"神奈川県","addressCountry":"JP"},"sameAs":["https://www.instagram.com/mizonokuchi.clover/","https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/"]}
+</script>
 <meta name="description" content="溝の口駅北口徒歩3分、赤と黒のカウンター23席。GIRLS BAR CLOVER。1SET 50分 税・サービス込¥3,600、初回1SET ¥2,000クーポン。カラオケ無料・ダーツ¥100。19:00–LAST、月曜定休（ポケパラ表記）。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -914,6 +929,35 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
   .ticker-track{gap:5px 16px}
 }
 
+
+/* ---------- fix pass: neon / next event / reviews / mobile nav ---------- */
+.hero-neon{position:absolute;z-index:1;right:clamp(14px,4vw,64px);top:34%;margin:0;
+  max-width:min(42vw,420px);text-align:center;pointer-events:none;transform:rotate(-4deg);
+  font-family:var(--script);font-size:clamp(34px,5.6vw,68px);line-height:1.12;color:#ffd7f4;
+  text-shadow:0 0 6px #ff8fe6,0 0 18px var(--neon),0 0 42px rgba(255,79,216,.75)}
+.hero-neon span{display:block;white-space:nowrap}
+body.motion-off .hero-neon{animation:none}
+@media(prefers-reduced-motion:no-preference){.hero-neon{animation:flicker 7s linear infinite}}
+@media(max-width:640px){.hero-neon{top:29%;right:16px;max-width:46vw;font-size:clamp(25px,7.4vw,32px)}}
+.neon-sign{max-width:100%;overflow-wrap:break-word}
+@media(max-width:640px){.neon-sign{font-size:clamp(38px,11.5vw,52px)}}
+.event-next{grid-column:1/-1;min-height:0;background:linear-gradient(120deg,rgba(195,154,69,.2),rgba(223,53,44,.1)),var(--panel);border-color:rgba(226,196,124,.55)}
+.event-next .event-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.event .ended{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.14em;
+  color:var(--faint);border:1px solid var(--line-strong);border-radius:99px;padding:2px 10px}
+.review-grid{display:grid;gap:16px}
+@media(min-width:860px){.review-grid{grid-template-columns:repeat(3,1fr)}}
+.review-card{background:linear-gradient(180deg,rgba(255,255,255,.028),transparent 42%),var(--panel);
+  border:1px solid var(--line);border-radius:var(--r-l);padding:26px 24px;box-shadow:var(--shadow-card)}
+.review-card .ic-svg{width:30px;height:30px;color:var(--gold)}
+.review-card h3{margin:12px 0 6px;font-size:18px;letter-spacing:.04em}
+.review-card p{margin:0;color:var(--dim);font-size:13.5px;line-height:1.85}
+.access-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.cal-today{min-height:42px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);
+  background:#101011;color:var(--white);font-weight:800;font-size:12.5px}
+.cal-today:hover{border-color:rgba(226,196,124,.6)}
+.bottom-bar{grid-template-columns:repeat(5,1fr)}
+.bottom-bar a{font-size:10.5px;padding:2px 1px}
 </style>
 </head>
 <body>
@@ -960,6 +1004,7 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
       <a href="#about">お店のこと</a>
       <a href="#coupon">クーポン・料金</a>
       <a href="#cast">キャスト</a>
+      <a href="#review">口コミ</a>
       <a href="#event">イベント</a>
       <a href="#access">アクセス</a>
       <a href="#recruit">求人</a>
@@ -1027,13 +1072,6 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
     <g id="tv1" transform="translate(215 215) scale(.92)"></g>
     <g id="tv2" transform="translate(455 190) scale(.66)" opacity=".9"></g>
 
-    <!-- ネオンサイン（店内の実物モチーフ） -->
-    <g transform="translate(1015 345) rotate(-4)">
-      <text text-anchor="middle" font-family="'Ms Madi',cursive" font-size="64" fill="#ffd7f4"
-        style="text-shadow:none" stroke="#ff4fd8" stroke-width="1.4">Good Vibes</text>
-      <text y="58" text-anchor="middle" font-family="'Ms Madi',cursive" font-size="64" fill="#ffd7f4"
-        stroke="#ff4fd8" stroke-width="1.4">Only</text>
-    </g>
 
     <!-- 床 -->
     <polygon points="0,585 1200,585 1200,760 0,760" fill="url(#floorG)"/>
@@ -1059,6 +1097,7 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
     <!-- 赤いスツールの列 -->
     <g id="stools"></g>
   </svg>
+  <p class="hero-neon" aria-hidden="true"><span>Good Vibes</span><span>Only</span></p>
 
   <div class="hero-copy">
     <span class="status" id="statusChip"><span class="dot"></span><span id="statusText">営業時間を確認中…</span></span>
@@ -1130,7 +1169,7 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
           <li><span class="k">お支払い</span><b>カード可</b></li>
           <li><span class="k">アクセス</span><b><span class="ph">溝の口駅北口&nbsp;</span><span class="ph">徒歩3分</span></b></li>
         </ul>
-        <p class="src" style="margin-top:12px"><span class="ph">出典：</span><span class="ph">ポケパラ店舗ページ</span><span class="ph">（2026年12月26日確認）。</span><span class="ph">在籍数・</span><span class="ph">徒歩分数は</span><span class="ph">掲載サイト間で</span><span class="ph">表記が</span><span class="ph">異なります</span><span class="ph">（下部の</span><span class="ph">確認事項参照）。</span></p>
+        <p class="src" style="margin-top:12px"><span class="ph">出典：</span><span class="ph">ポケパラ店舗ページ</span><span class="ph">（2026年12月26日確認）。</span><span class="ph">在籍数・</span><span class="ph">徒歩分数は</span><span class="ph">掲載サイト間で</span><span class="ph">表記が</span><span class="ph">異なります</span><span class="ph">（下部の</span><span class="ph">「ご来店前に</span><span class="ph">ご確認ください」</span><span class="ph">参照）。</span></p>
       </div>
     </div>
 
@@ -1361,51 +1400,88 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
     </p>
   </section>
 
-  <!-- 04 event -->
+  <!-- 04 review -->
+  <section id="review">
+    <div class="sec-head"><span class="sec-no">04</span><h2>口コミ</h2><span class="sec-en">REVIEWS</span></div>
+    <div class="sec-rule"></div>
+    <p class="lead"><span class="ph">ポケパラの</span><span class="ph">口コミや</span><span class="ph">Instagramの</span><span class="ph">告知で</span><span class="ph">話題に上がるのは、</span><span class="ph">季節の</span><span class="ph">コスプレイベントと、</span><span class="ph">気軽に入れる</span><span class="ph">カウンターの</span><span class="ph">雰囲気です。</span><span class="ph">実際の</span><span class="ph">口コミ本文は</span><span class="ph">ポケパラ</span><span class="ph">店舗ページで</span><span class="ph">ご覧いただけます。</span></p>
+    <div class="review-grid">
+      <article class="review-card">
+        <svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-dress"></use></svg>
+        <h3><span class="ph">コスプレイベントが</span><span class="ph">好評</span></h3>
+        <p><span class="ph">普段は</span><span class="ph">私服スタイルの</span><span class="ph">店だからこそ、</span><span class="ph">猫耳・</span><span class="ph">メイド・</span><span class="ph">ドレスなど</span><span class="ph">季節の</span><span class="ph">イベントが</span><span class="ph">口コミでも</span><span class="ph">話題に上がります。</span></p>
+      </article>
+      <article class="review-card">
+        <svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-seat"></use></svg>
+        <h3><span class="ph">お一人様でも</span><span class="ph">団体でも</span></h3>
+        <p><span class="ph">カウンターは</span><span class="ph">2つの</span><span class="ph">エリアに</span><span class="ph">分かれていて、</span><span class="ph">お一人様でも</span><span class="ph">団体様でも</span><span class="ph">気兼ねなく</span><span class="ph">過ごせる</span><span class="ph">空間として</span><span class="ph">紹介されています。</span></p>
+      </article>
+      <article class="review-card">
+        <svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-music"></use></svg>
+        <h3><span class="ph">カラオケ無料で</span><span class="ph">盛り上がれる</span></h3>
+        <p><span class="ph">カラオケは</span><span class="ph">何曲歌っても</span><span class="ph">無料、</span><span class="ph">ダーツは</span><span class="ph">1プレイ¥100。</span><span class="ph">ちょっと</span><span class="ph">飲みたい時も、</span><span class="ph">友達と</span><span class="ph">盛り上がりたい時も</span><span class="ph">使いやすい</span><span class="ph">お店です。</span></p>
+      </article>
+    </div>
+    <p style="margin:20px 0 0;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-red" href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener"><span><span class="ph">ポケパラで</span><span class="ph">口コミを見る</span></span></a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener"><span><span class="ph">Instagramで</span><span class="ph">雰囲気を見る</span></span></a>
+    </p>
+  </section>
+
+  <!-- 05 event -->
   <section id="event">
-    <div class="sec-head"><span class="sec-no">04</span><h2>イベント</h2><span class="sec-en">EVENTS</span></div>
+    <div class="sec-head"><span class="sec-no">05</span><h2>イベント</h2><span class="sec-en">EVENTS</span></div>
     <div class="sec-rule"></div>
     <p class="lead"><span class="ph">普段は</span><span class="ph">私服の</span><span class="ph">CLOVERですが、</span><span class="ph">季節の</span><span class="ph">コスプレイベントが</span><span class="ph">名物です。</span><span class="ph">下は</span><span class="ph">Instagramで</span><span class="ph">告知されてきた</span><span class="ph">イベントの</span><span class="ph">記録です。</span><span class="ph">次回の</span><span class="ph">開催は</span><span class="ph">Instagramと</span><span class="ph">ポケパラで</span><span class="ph">お知らせします。</span></p>
 
     <div class="event-grid">
+      <article class="event event-next">
+        <span class="when">NEXT EVENT</span>
+        <h3><span class="ph">次回イベントは</span><span class="ph">Instagramで</span><span class="ph">お知らせします</span></h3>
+        <p><span class="ph">季節の</span><span class="ph">コスプレイベントは</span><span class="ph">不定期開催です。</span><span class="ph">次回の</span><span class="ph">日程と</span><span class="ph">内容は、</span><span class="ph">公式Instagramと</span><span class="ph">ポケパラの</span><span class="ph">最新告知を</span><span class="ph">ご確認ください。</span><span class="ph">下の6件は</span><span class="ph">これまでの</span><span class="ph">開催記録です。</span></p>
+        <div class="event-actions">
+          <a class="btn btn-red" href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">Instagramを見る</a>
+          <a class="btn btn-ghost" href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener"><span><span class="ph">ポケパラを</span><span class="ph">見る</span></span></a>
+        </div>
+      </article>
       <article class="event xmas">
         <span class="deco"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-tree"></use></svg></span>
-        <span class="when">12/21 – 12/25</span>
+        <span class="when">2026.12.21 – 12.25</span><span class="ended">終了・開催記録</span>
         <h3><span class="ph">クリスマス</span><span class="ph">イベント</span></h3>
         <p><span class="ph">赤い</span><span class="ph">サンタコスプレで</span><span class="ph">お迎え。</span><span class="ph">「クリスマス</span><span class="ph">イベント最終日…</span><span class="ph">女の子たちが</span><span class="ph">可愛い</span><span class="ph">サンタの</span><span class="ph">コスプレ」</span><span class="ph">（スタッフブログより）。</span></p>
         <span class="src"><span class="ph">Instagram告知</span><span class="ph">（2026年12月）</span></span>
       </article>
       <article class="event pinkev">
         <span class="deco"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-dress"></use></svg></span>
-        <span class="when">11/21</span>
+        <span class="when">11/21</span><span class="ended">終了・開催記録</span>
         <h3><span class="ph">冬の</span><span class="ph">デート服</span><span class="ph">イベント</span></h3>
         <p><span class="ph">「いつもと</span><span class="ph">ひと味違う</span><span class="ph">デート服で</span><span class="ph">お迎えします」。</span><span class="ph">私服の</span><span class="ph">店だからこそ</span><span class="ph">際立つ、</span><span class="ph">特別な</span><span class="ph">装いの日。</span></p>
         <span class="src"><span class="ph">Instagram告知</span><span class="ph">（2026年11月）</span></span>
       </article>
       <article class="event">
         <span class="deco"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-cat"></use></svg></span>
-        <span class="when">3 DAYS</span>
+        <span class="when">3 DAYS</span><span class="ended">終了・開催記録</span>
         <h3><span class="ph">猫耳コス／</span><span class="ph">メイドコス</span></h3>
         <p><span class="ph">猫耳と</span><span class="ph">メイドの</span><span class="ph">コスプレ</span><span class="ph">3日間イベント。</span><span class="ph">口コミでも</span><span class="ph">コスプレイベントが</span><span class="ph">好評です。</span></p>
         <span class="src"><span class="ph">Instagram告知</span><span class="ph">（2026年11月）</span></span>
       </article>
       <article class="event pinkev">
         <span class="deco"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-moon"></use></svg></span>
-        <span class="when">EVENT</span>
+        <span class="when">EVENT</span><span class="ended">終了・開催記録</span>
         <h3><span class="ph">パジャマ</span><span class="ph">イベント</span></h3>
         <p><span class="ph">「本日</span><span class="ph">パジャマイベント</span><span class="ph">最終日です！</span><span class="ph">皆様の</span><span class="ph">ご来店</span><span class="ph">お待ちしております」</span></p>
         <span class="src"><span class="ph">Instagram告知</span><span class="ph">（2025年4月）</span></span>
       </article>
       <article class="event gold">
         <span class="deco"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-crown"></use></svg></span>
-        <span class="when">EVENT</span>
+        <span class="when">EVENT</span><span class="ended">終了・開催記録</span>
         <h3><span class="ph">ドレス</span><span class="ph">イベント</span></h3>
         <p><span class="ph">いつもの</span><span class="ph">私服から</span><span class="ph">一転、</span><span class="ph">ドレス姿の夜。</span><span class="ph">口コミでも</span><span class="ph">話題に上がる</span><span class="ph">定番イベントです。</span></p>
         <span class="src"><span class="ph">口コミ・</span><span class="ph">Instagramより</span></span>
       </article>
       <article class="event gold">
         <span class="deco"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-gift"></use></svg></span>
-        <span class="when">2025.09</span>
+        <span class="when">2025.09</span><span class="ended">終了・開催記録</span>
         <h3><span class="ph">1st Anniversary&nbsp;</span><span class="ph">抽選会</span></h3>
         <p><span class="ph">2024年7月下旬の</span><span class="ph">グランドオープンから</span><span class="ph">1周年。</span><span class="ph">豪華景品の</span><span class="ph">抽選会と</span><span class="ph">「結果発表」で</span><span class="ph">盛り上がりました。</span></p>
         <span class="src"><span class="ph">Instagram告知</span><span class="ph">（2025年9月）</span></span>
@@ -1415,7 +1491,7 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
 
   <!-- 05 access -->
   <section id="access">
-    <div class="sec-head"><span class="sec-no">05</span><h2><span class="ph">アクセス・</span><span class="ph">営業日</span></h2><span class="sec-en">ACCESS</span></div>
+    <div class="sec-head"><span class="sec-no">06</span><h2><span class="ph">アクセス・</span><span class="ph">営業日</span></h2><span class="sec-en">ACCESS</span></div>
     <div class="sec-rule"></div>
 
     <div class="access-grid">
@@ -1429,8 +1505,14 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
           <tr><th>席数</th><td><span class="ph">カウンター</span><span class="ph">23席・</span><span class="ph">2ブロック</span></td></tr>
           <tr><th>Instagram</th><td><a href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">@mizonokuchi.clover</a></td></tr>
           <tr><th>ポケパラ</th><td><a href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener"><span class="ph">店舗ページ</span><span class="ph">（クーポン・</span><span class="ph">キャスト・</span><span class="ph">口コミ）</span></a></td></tr>
+          <tr><th>地図</th><td><a href="https://www.google.com/maps/search/?api=1&amp;query=GIRLS+BAR+CLOVER+%E6%BA%9D%E3%81%AE%E5%8F%A3" target="_blank" rel="noopener"><span class="ph">Googleマップで</span><span class="ph">「GIRLS BAR CLOVER 溝の口」を</span><span class="ph">検索</span></a></td></tr>
+          <tr><th>公式LINE</th><td><span class="ph">公式アカウントは</span><span class="ph">確認中のため、</span><span class="ph">最新情報は</span><span class="ph">Instagramと</span><span class="ph">ポケパラで</span><span class="ph">ご確認ください</span></td></tr>
         </table>
-        <p class="note" style="margin-top:14px"><span class="ph">住所・</span><span class="ph">電話番号・</span><span class="ph">地図は、</span><span class="ph">掲載サイト間で</span><span class="ph">表記が</span><span class="ph">食い違うため、</span><span class="ph">この案では</span><span class="ph">店舗確認後に</span><span class="ph">掲載します。</span><span class="ph">来店前は</span><span class="ph">Instagramと</span><span class="ph">ポケパラの</span><span class="ph">最新情報を</span><span class="ph">ご確認ください。</span></p>
+        <div class="access-actions">
+          <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=GIRLS+BAR+CLOVER+%E6%BA%9D%E3%81%AE%E5%8F%A3" target="_blank" rel="noopener"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-map"></use></svg><span><span class="ph">地図で</span><span class="ph">場所を調べる</span></span></a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <p class="note" style="margin-top:14px"><span class="ph">住所・</span><span class="ph">電話番号・</span><span class="ph">地図は、</span><span class="ph">掲載サイト間で</span><span class="ph">表記が</span><span class="ph">食い違うため、</span><span class="ph">正確な情報は</span><span class="ph">店舗確認後に</span><span class="ph">掲載します。</span><span class="ph">来店前は</span><span class="ph">Instagramと</span><span class="ph">ポケパラの</span><span class="ph">最新情報を</span><span class="ph">ご確認ください。</span></p>
       </div>
 
       <div class="cal">
@@ -1438,13 +1520,14 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
           <button class="cal-nav" type="button" id="calPrev" aria-label="前の月"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-chevron-left"></use></svg></button>
           <h3 id="calTitle">—</h3>
           <span class="sp"></span>
+          <button class="cal-today" type="button" id="calToday">今月</button>
           <button class="cal-nav" type="button" id="calNext" aria-label="次の月"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-chevron-right"></use></svg></button>
         </div>
         <div class="cal-grid" id="calGrid"></div>
         <div class="cal-legend">
           <span><i style="background:#2c2c2c;border:1px solid var(--line)"></i>営業 19:00–LAST</span>
           <span><i style="background:rgba(229,52,43,.45)"></i>月曜定休（ポケパラ表記）</span>
-          <span><i style="background:transparent;outline:2px solid var(--clover);outline-offset:-2px"></i>今日</span>
+          <span><i style="background:transparent;outline:2px solid var(--gold-soft);outline-offset:-2px"></i>今日</span>
         </div>
         <p class="note" style="margin:12px 0 0"><span class="ph">※ 月曜の</span><span class="ph">営業可否は</span><span class="ph">掲載サイト間で</span><span class="ph">矛盾しています。</span><span class="ph">確定次第、</span><span class="ph">このカレンダーに</span><span class="ph">反映します。</span></p>
       </div>
@@ -1488,37 +1571,25 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
     </div>
   </section>
 
-  <!-- confirmation / sources -->
-  <section aria-label="この案の設計意図と確認事項">
+  <!-- before you visit -->
+  <section aria-label="ご来店前の確認事項">
     <div class="confirm">
-      <h3><span class="ph">パターン3</span><span class="ph">「こもれび」</span><span class="ph">再構築版 —&nbsp;</span><span class="ph">設計意図と</span><span class="ph">確認事項</span></h3>
-      <p><span class="ph">ポケパラと</span><span class="ph">Instagramで</span><span class="ph">確認した</span><span class="ph">実店舗の</span><span class="ph">姿に合わせて</span><span class="ph">作り直しました。</span><span class="ph">黒い壁と</span><span class="ph">長いカウンター、</span><span class="ph">赤いスツールの列、</span><span class="ph">白セリフの</span><span class="ph">「CLOVER」ロゴと</span><span class="ph">金の四つ葉、</span><span class="ph">ピンクのネオン</span><span class="ph">「Good Vibes Only」</span><span class="ph">1点だけ。</span><span class="ph">言葉づかいは</span><span class="ph">お店自身の</span><span class="ph">「気軽に」</span><span class="ph">「お得な</span><span class="ph">クーポン発行中」という</span><span class="ph">親しみやすい</span><span class="ph">調子を</span><span class="ph">そのまま使い、</span><span class="ph">キャストは</span><span class="ph">Instagramの</span><span class="ph">CAST PROFILE形式</span><span class="ph">（黒×金と</span><span class="ph">淡いピンクの</span><span class="ph">2テンプレート交互）で</span><span class="ph">並べています。</span><span class="ph">高級ラウンジ風の</span><span class="ph">金黒づくし、</span><span class="ph">ネオンクラブ風、</span><span class="ph">メイドカフェ風の</span><span class="ph">ピンクづくしは、</span><span class="ph">実店舗と</span><span class="ph">違うため</span><span class="ph">避けました。</span></p>
-      <div class="swatches">
-        <div class="sw"><i style="background:#101010"></i><span>壁の黒 #101010</span></div>
-        <div class="sw"><i style="background:#e5342b"></i><span>スツールの赤 #E5342B</span></div>
-        <div class="sw"><i style="background:#faf7f0"></i><span>ロゴの白 #FAF7F0</span></div>
-        <div class="sw"><i style="background:#c9a24b"></i><span>四つ葉の金 #C9A24B</span></div>
-        <div class="sw"><i style="background:#ff4fd8"></i><span>ネオンのピンク #FF4FD8</span></div>
-        <div class="sw"><i style="background:#f7d9e4"></i><span>プロフィールの淡ピンク</span></div>
-      </div>
-      <p><b style="color:var(--white)"><span class="ph">店舗確認が</span><span class="ph">必要な事項</span><span class="ph">（掲載サイト間で</span><span class="ph">矛盾・未確認）：</span></b></p>
+      <h3><span class="ph">ご来店前に</span><span class="ph">ご確認ください</span></h3>
+      <p><span class="ph">掲載サイト間で</span><span class="ph">表記が</span><span class="ph">異なる項目が</span><span class="ph">あります。</span><span class="ph">来店前は</span><span class="ph">Instagramと</span><span class="ph">ポケパラの</span><span class="ph">最新情報を</span><span class="ph">ご確認ください。</span></p>
       <ul>
-        <li><span class="ph">定休日：</span><span class="ph">ポケパラは</span><span class="ph">月曜定休、</span><span class="ph">夜遊びショコラは</span><span class="ph">年中無休。</span><span class="ph">【月火限定】</span><span class="ph">クーポンが</span><span class="ph">月曜を</span><span class="ph">含む点も</span><span class="ph">矛盾しています。</span></li>
-        <li><span class="ph">在籍キャスト数：</span><span class="ph">ポケパラは</span><span class="ph">40名以上、</span><span class="ph">夜遊びショコラは</span><span class="ph">22名。</span></li>
-        <li><span class="ph">徒歩分数：</span><span class="ph">ポケパラは</span><span class="ph">溝の口駅北口</span><span class="ph">徒歩3分、</span><span class="ph">夜遊びショコラは</span><span class="ph">徒歩4分。</span></li>
-        <li><span class="ph">住所・</span><span class="ph">電話番号・</span><span class="ph">地図：</span><span class="ph">掲載サイト間で</span><span class="ph">電話番号の</span><span class="ph">表記が</span><span class="ph">異なるため、</span><span class="ph">この案では</span><span class="ph">未掲載です</span><span class="ph">（求人の</span><span class="ph">採用担当番号のみ</span><span class="ph">掲載）。</span></li>
-        <li><span class="ph">延長・</span><span class="ph">スタッフドリンク・</span><span class="ph">クーポン</span><span class="ph">適用後の</span><span class="ph">税・</span><span class="ph">サービス料の</span><span class="ph">扱い。</span></li>
-        <li><span class="ph">Instagram</span><span class="ph">（@mizonokuchi.clover）は</span><span class="ph">ログイン壁のため、</span><span class="ph">投稿内容は</span><span class="ph">検索インデックスの</span><span class="ph">要約に</span><span class="ph">基づきます。</span><span class="ph">フォロワー数は</span><span class="ph">約1.2〜1.5Kと</span><span class="ph">表記が</span><span class="ph">揺れています。</span></li>
-        <li><span class="ph">求人広告に</span><span class="ph">載っていた</span><span class="ph">2つ目の</span><span class="ph">Instagramと</span><span class="ph">TikTokの</span><span class="ph">アカウントは、</span><span class="ph">公式かどうか</span><span class="ph">未確認のため</span><span class="ph">リンクしていません。</span><span class="ph">Xアカウントは</span><span class="ph">見つかりませんでした。</span></li>
-        <li><span class="ph">店内・</span><span class="ph">キャストの写真：</span><span class="ph">この案の</span><span class="ph">イラストと</span><span class="ph">プロフィール枠は</span><span class="ph">イメージです。</span><span class="ph">実写真</span><span class="ph">（赤いスツールの列・</span><span class="ph">ネオン・</span><span class="ph">顔出し可否に</span><span class="ph">配慮した</span><span class="ph">キャスト写真）への</span><span class="ph">差し替えが</span><span class="ph">前提です。</span></li>
+        <li><span class="ph">定休日：</span><span class="ph">ポケパラは</span><span class="ph">月曜定休、</span><span class="ph">夜遊びショコラは</span><span class="ph">年中無休の</span><span class="ph">表記です。</span><span class="ph">月火限定クーポンの</span><span class="ph">月曜の</span><span class="ph">適用可否も</span><span class="ph">あわせて</span><span class="ph">確認中です。</span></li>
+        <li><span class="ph">在籍キャスト数：</span><span class="ph">ポケパラは</span><span class="ph">40名以上、</span><span class="ph">夜遊びショコラは</span><span class="ph">22名の</span><span class="ph">表記です。</span></li>
+        <li><span class="ph">徒歩分数：</span><span class="ph">ポケパラは</span><span class="ph">溝の口駅北口</span><span class="ph">徒歩3分、</span><span class="ph">夜遊びショコラは</span><span class="ph">徒歩4分の</span><span class="ph">表記です。</span></li>
+        <li><span class="ph">住所・</span><span class="ph">電話番号：</span><span class="ph">掲載サイト間で</span><span class="ph">表記が</span><span class="ph">異なるため、</span><span class="ph">正確な情報は</span><span class="ph">店舗確認後に</span><span class="ph">掲載します</span><span class="ph">（求人の</span><span class="ph">採用担当番号は</span><span class="ph">求人欄に</span><span class="ph">掲載しています）。</span></li>
+        <li><span class="ph">公式LINE・</span><span class="ph">TikTok・</span><span class="ph">2つ目の</span><span class="ph">Instagramは</span><span class="ph">公式かどうか</span><span class="ph">確認中のため、</span><span class="ph">リンクしていません。</span></li>
+        <li><span class="ph">延長・</span><span class="ph">スタッフドリンク・</span><span class="ph">クーポン</span><span class="ph">適用後の</span><span class="ph">税・</span><span class="ph">サービス料の</span><span class="ph">扱いは、</span><span class="ph">掲載情報に</span><span class="ph">明示がないため</span><span class="ph">確認中です。</span></li>
       </ul>
-      <p><b style="color:var(--white)"><span class="ph">出典</span><span class="ph">（2026年12月26日調査）：</span></b></p>
-      <ul>
-        <li><span class="ph">ポケパラ</span><span class="ph">店舗ページ：</span><a href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/</a></li>
-        <li><span class="ph">ポケパラ</span><span class="ph">体入・求人ページ：</span><a href="https://www.pokepara-tainew.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">https://www.pokepara-tainew.jp/kanagawa/m22/a10340/shop21834/</a></li>
-        <li><span class="ph">Instagram：</span><a href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">https://www.instagram.com/mizonokuchi.clover/</a></li>
-        <li><span class="ph">夜遊びショコラ</span><span class="ph">（表記の</span><span class="ph">食い違い確認用）：</span><a href="https://town-night.jp/kanagawa/a_326/shop/009062/" target="_blank" rel="noopener">https://town-night.jp/kanagawa/a_326/shop/009062/</a></li>
-      </ul>
+      <p class="src"><span class="ph">出典</span><span class="ph">（2026年12月26日確認）：</span>
+        <a href="https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">ポケパラ店舗ページ</a>／
+        <a href="https://www.pokepara-tainew.jp/kanagawa/m22/a10340/shop21834/" target="_blank" rel="noopener">ポケパラ体入・求人ページ</a>／
+        <a href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener">Instagram</a>／
+        <a href="https://town-night.jp/kanagawa/a_326/shop/009062/" target="_blank" rel="noopener">夜遊びショコラ</a>
+      </p>
     </div>
   </section>
 
@@ -1541,6 +1612,7 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
       <a href="#about">お店のこと</a>
       <a href="#coupon">クーポン・料金</a>
       <a href="#cast">キャスト</a>
+      <a href="#review">口コミ</a>
       <a href="#event">イベント</a>
       <a href="#access">アクセス・営業日</a>
       <a href="#recruit">求人</a>
@@ -1552,7 +1624,8 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
 <nav class="bottom-bar" aria-label="クイックナビゲーション">
   <a class="hot" href="#coupon"><span class="ic"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-ticket"></use></svg></span>初回 ¥2,000</a>
   <a href="#cast"><span class="ic"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-clover"></use></svg></span>キャスト</a>
-  <a href="https://www.instagram.com/mizonokuchi.clover/" target="_blank" rel="noopener"><span class="ic"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-camera"></use></svg></span>Instagram</a>
+  <a href="#event"><span class="ic"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-party"></use></svg></span>イベント</a>
+  <a href="#access"><span class="ic"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-map"></use></svg></span>アクセス</a>
   <a href="#recruit"><span class="ic"><svg class="ic-svg" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg></span>求人</a>
 </nav>
 
@@ -1724,6 +1797,9 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
   document.getElementById("calPrev").addEventListener("click",function(){
     viewM--; if(viewM<1){ viewM=12; viewY--; } renderCal();
   });
+  document.getElementById("calToday").addEventListener("click",function(){
+    viewY = now.year; viewM = now.month; renderCal();
+  });
   document.getElementById("calNext").addEventListener("click",function(){
     viewM++; if(viewM>12){ viewM=1; viewY++; } renderCal();
   });
@@ -1808,7 +1884,7 @@ nav.main a,.motion-toggle,.mt-label,.wordmark,.logo-main,
   var revealEls = document.querySelectorAll(
     ".sec-head,.sec-rule,.lead,.voice,.fact-list,.perk,.neon-band," +
     ".coupon-card,.menu,.calc,.coupon-copy,.cast-toolbar,.cast-card," +
-    ".event,.info-table,.cal,.recruit,.confirm");
+    ".event,.review-card,.info-table,.cal,.recruit,.confirm");
   if(reduceMotion || !("IntersectionObserver" in window)){
     revealEls.forEach(function(el){ el.classList.add("in"); });
   }else{
