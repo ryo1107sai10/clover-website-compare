@@ -986,6 +986,45 @@ footer .wordmark b{font-size:1em}
 .hero h1 .clover{font-weight:400;letter-spacing:.02em;color:#fff;margin-top:.04em}
 .no-image .ni-small{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:400;
   font-size:clamp(8px,2vw,10px);letter-spacing:.05em;color:#fff}
+
+/* ============================================================
+   Fix: emblem centring + hero text overlap (mobile report).
+   Measured on renders: the gold emblem sat ~0.055em above and
+   ~0.01em right of the O counter centre (top:50% is the line
+   box centre, not the cap-height centre), so nudge it down/left.
+   The hero copy and hero bottom were both absolutely positioned
+   over a fixed-height scene, so on short/narrow screens the
+   price block covered the meta pills; the neon script also sat
+   on top of the lead line. The hero is now a flex column over
+   an absolute scene: copy, then bottom block pushed down with
+   margin-top:auto, and the hero grows instead of overlapping.
+   ============================================================ */
+.logo-o .clover-in,.hero h1 .clover .logo-o .clover-in{
+  left:calc(50% - .01em);top:calc(50% + .055em)}
+.hero{display:flex;flex-direction:column;min-height:min(92svh,820px)}
+.hero-scene{position:absolute;inset:0;width:100%;height:100%;min-height:0}
+.hero-copy{position:relative;inset:auto;width:100%;flex:none}
+.hero-bottom{position:relative;left:auto;right:auto;bottom:auto;margin-top:auto}
+/* GIRLS BAR centred over the CLOVER word itself, not the page */
+.hero h1{width:fit-content;max-width:100%}
+@media(min-width:880px){
+  .hero{min-height:min(88svh,860px)}
+}
+/* neon script would sit on the lead line below desktop widths */
+@media(max-width:879px){
+  .hero-neon{display:none}
+  .hero-bottom{padding-bottom:28px}
+}
+@media(max-width:640px){
+  .hero-copy{padding-top:26px}
+  .hero h1{margin-top:18px}
+  .hero-lead{margin-top:18px}
+  .hero-lead::before{margin-bottom:12px}
+  .hero-meta{margin-top:14px}
+  .hero-meta>span{padding:5px 11px}
+  .hero-bottom{padding-top:38px}
+  .hero-bottom-in{gap:12px 18px}
+}
 </style>
 </head>
 <body>
