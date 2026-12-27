@@ -5,7 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="溝の口のガールズバー GIRLS BAR CLOVER。赤と黒のカウンター23席、私服のキャスト40名以上。初回1SET ¥2,000、通常1SET 50分 ¥3,600（税・サービス込）。カラオケ無料、ダーツ¥100。溝の口駅北口から徒歩3分、19:00–LAST。" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230f0e11'/%3E%3Cg fill='%23ff3ea5'%3E%3Ccircle cx='14' cy='14' r='7'/%3E%3Ccircle cx='26' cy='14' r='7'/%3E%3Ccircle cx='14' cy='26' r='7'/%3E%3Ccircle cx='26' cy='26' r='7'/%3E%3C/g%3E%3C/svg%3E" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="GIRLS BAR CLOVER" />
+<meta property="og:title" content="GIRLS BAR CLOVER｜溝の口 — 初回1SET ¥2,000" />
+<meta property="og:description" content="溝の口駅北口から徒歩3分。赤と黒のカウンター23席、私服のキャスト40名以上。初回1SET ¥2,000、通常1SET 50分 ¥3,600（税・サービス込）。カラオケ無料、ダーツ¥100。19:00–LAST。" />
+<meta property="og:url" content="https://ryo1107sai10.github.io/clover-website-compare/pattern-2-pink-shot/" />
+<meta property="og:image" content="https://ryo1107sai10.github.io/clover-website-compare/pattern-2-pink-shot/assets/counter-red.webp" />
+<meta property="og:locale" content="ja_JP" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="GIRLS BAR CLOVER｜溝の口 — 初回1SET ¥2,000" />
+<meta name="twitter:description" content="溝の口駅北口から徒歩3分。カウンター23席、カラオケ無料、ダーツ¥100。初回1SET ¥2,000、19:00–LAST。" />
+<meta name="twitter:image" content="https://ryo1107sai10.github.io/clover-website-compare/pattern-2-pink-shot/assets/counter-red.webp" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"GIRLS BAR CLOVER",
+"description":"溝の口のガールズバー。赤と黒のカウンター23席、私服のキャスト40名以上。カラオケ無料、ダーツ1回¥100。",
+"address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"神奈川県","addressLocality":"川崎市高津区","streetAddress":"溝口1-8-13 益美家ビル2F"},
+"geo":{"@type":"GeoCoordinates","latitude":35.5996069,"longitude":139.6134158},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"19:00"}],
+"sameAs":["https://www.instagram.com/mizonokuchi.clover/","https://www.pokepara.jp/kanagawa/m22/a10340/shop21834/"]}
+</script>
 <title>GIRLS BAR CLOVER｜溝の口 — 初回1SET ¥2,000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -61,7 +80,7 @@
   /* animated background layer */
   #bgMotion{position:fixed;inset:0;width:100vw;max-width:100vw;height:100dvh;z-index:0;pointer-events:none;display:block;
     opacity:1;transition:opacity .6s ease}
-  #bgMotion.is-off{opacity:0}
+  #bgMotion.is-off,html.motion-off #bgMotion{opacity:0}
   @media(prefers-reduced-motion:reduce){#bgMotion{display:none}}
   button{font-family:inherit;cursor:pointer}
   :focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
@@ -316,8 +335,29 @@
     border-color:transparent;color:#fff;box-shadow:0 12px 24px -12px rgba(216,17,95,.8)}
   .stepper button[data-d="1"]:hover{color:#fff;filter:brightness(1.08)}
   .stepper button:active{transform:scale(.92)}
+  .stepper button{display:inline-flex;align-items:center;justify-content:center}
+  .stepper button .ic{width:18px;height:18px}
   .stepper output{font-family:var(--display);font-weight:900;font-size:21px;min-width:30px;text-align:center;
     font-variant-numeric:tabular-nums}
+  .sim-cond{border-top:1px dashed var(--line-strong);margin-top:14px;padding-top:16px}
+  .sim-cond-label{font-weight:700;font-size:14px;margin:0 0 10px}
+  .cond-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .cond-field{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:var(--faint);letter-spacing:.04em}
+  .cond-field select{appearance:none;-webkit-appearance:none;background:var(--panel2);color:var(--ink);
+    border:1px solid var(--line-strong);border-radius:12px;padding:11px 34px 11px 14px;min-height:46px;
+    font-family:inherit;font-weight:700;font-size:14.5px;cursor:pointer;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23ff8fbe' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 13px center}
+  .cond-toggles{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+  .cond-toggles button{background:transparent;color:var(--muted);border:1px solid var(--line-strong);
+    border-radius:999px;font-weight:700;font-size:13px;padding:9px 15px;min-height:42px;
+    display:inline-flex;align-items:center;gap:7px;
+    transition:border-color .35s ease,color .35s ease,background .35s ease}
+  .cond-toggles button .ic{color:var(--faint)}
+  .cond-toggles button[aria-pressed="true"]{background:rgba(255,62,165,.13);border-color:rgba(255,62,165,.65);color:var(--pink-soft)}
+  .cond-toggles button[aria-pressed="true"] .ic{color:var(--pink)}
+  .cond-msg{font-size:12.5px;font-weight:500;line-height:1.85;color:var(--muted);margin:11px 0 0}
+  .cond-msg b{color:var(--gold-soft)}
   .sim-coupon-label{font-weight:700;font-size:14px;margin:16px 0 0}
   .coupon-pills{display:flex;gap:8px;flex-wrap:wrap;margin:11px 0 4px}
   .coupon-pills button{background:transparent;color:var(--muted);border:1px solid var(--line-strong);
@@ -327,6 +367,8 @@
   .coupon-pills button:hover{border-color:rgba(255,62,165,.6);color:var(--pink-soft);transform:translateY(-1.5px)}
   .coupon-pills button[aria-pressed="true"]{background:linear-gradient(120deg,var(--pink-deep),var(--pink));
     color:#fff;border-color:transparent;box-shadow:0 14px 28px -14px rgba(216,17,95,.85)}
+  .coupon-pills button:disabled{opacity:.38;cursor:not-allowed;transform:none}
+  .coupon-pills button:disabled:hover{border-color:var(--line-strong);color:var(--muted);transform:none}
   .sim-total{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
     border-top:1px dashed var(--line-strong);margin-top:18px;padding-top:18px}
   .sim-total .lab{font-family:var(--display);font-weight:900;font-size:15px;letter-spacing:.04em}
@@ -376,9 +418,9 @@
     gap:2px;text-align:center;padding:20px;color:var(--ink);
     background:radial-gradient(120% 90% at 50% 28%,#2b1b26 0%,#18161b 58%,#100f12 100%)}
   .cast-card.is-noimage .no-image{display:flex}
-  body.demo-off .cast-card.has-demo .cast-photo img,
-  body.demo-off .cast-card.has-demo .demo-badge{display:none}
-  body.demo-off .cast-card.has-demo .no-image{display:flex}
+  html.demo-off .cast-card.has-demo .cast-photo img,
+  html.demo-off .cast-card.has-demo .demo-badge{display:none}
+  html.demo-off .cast-card.has-demo .no-image{display:flex}
   .ni-girls{font-family:var(--serif);font-weight:600;font-size:9.5px;letter-spacing:.54em;color:var(--faint);margin:0 0 3px .54em}
   .ni-name{font-family:var(--serif);font-weight:800;font-size:clamp(24px,3.4vw,33px);letter-spacing:.13em;
     display:flex;align-items:center;line-height:1;margin:0}
@@ -447,8 +489,26 @@
   .event-list .when{font-family:var(--display);font-weight:900;color:#ff8fbe;font-size:13.5px;
     letter-spacing:.05em;white-space:nowrap}
   .event-list .ic{color:var(--gold-soft)}
+  .event-list li.next{background:rgba(255,62,165,.07);border:1px solid rgba(255,62,165,.35);
+    border-radius:14px;padding-left:16px;padding-right:16px;margin-bottom:4px}
+  .event-list li.next .when{color:#fff;background:linear-gradient(120deg,var(--pink-deep),var(--pink));
+    border-radius:999px;padding:3px 13px;justify-self:start}
+  .event-list .done{color:var(--faint);font-size:12px;font-weight:700;letter-spacing:.05em}
   @media(max-width:560px){.event-list li{grid-template-columns:1fr;gap:3px;padding:15px 2px}
     .event-list li:hover{padding-left:8px}}
+
+  /* voice / reviews (summaries of published reviews, attributed) */
+  .voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:860px){.voice-grid{grid-template-columns:1fr}}
+  .voice-card{background:linear-gradient(170deg,#1e1b22,#16141a);border:1px solid var(--line);
+    border-radius:20px;padding:28px 27px;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .5s var(--ease),border-color .5s ease}
+  .voice-card:hover{transform:translateY(-4px);border-color:rgba(255,62,165,.38)}
+  .voice-card .ic{color:var(--pink);width:24px;height:24px}
+  .voice-quote{font-family:var(--display);font-weight:900;font-size:20px;line-height:1.6;
+    letter-spacing:.02em;margin:14px 0 10px}
+  .voice-card p:not(.voice-quote){margin:0;color:var(--muted);font-weight:500;font-size:14px;line-height:1.9}
+  .voice-src{margin-top:auto;padding-top:16px;font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--gold-soft)}
 
   /* access */
   .access-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
@@ -543,9 +603,9 @@
     padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
     background:rgba(15,14,17,.88);backdrop-filter:blur(20px) saturate(1.3);
     -webkit-backdrop-filter:blur(20px) saturate(1.3);border-top:1px solid var(--line)}
-  .bottom-in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;gap:9px}
+  .bottom-in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr) 1.15fr;gap:7px}
   .bottom-in a{text-decoration:none;text-align:center;font-family:var(--display);font-weight:900;
-    font-size:14px;letter-spacing:.03em;white-space:nowrap;padding:13px 4px;min-height:50px;
+    font-size:13.5px;letter-spacing:.02em;white-space:nowrap;padding:13px 2px;min-height:50px;
     border-radius:13px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
     background:rgba(246,242,236,.04);transition:transform .3s var(--ease),border-color .3s ease}
   .bottom-in a:active{transform:scale(.97)}
@@ -572,6 +632,18 @@
     .cast-card:hover .cast-photo img{transform:none}
   }
 </style>
+<script>
+/* Restore saved toggle preferences before first paint, so demo images /
+   background motion never flash in the wrong state. The main script at the
+   end of the body owns the state and keeps the buttons in sync. */
+(function(){
+  try{
+    var p = JSON.parse(window.localStorage.getItem("clover-pattern2-toggle-prefs-v1") || "{}");
+    if(p.demo === false) document.documentElement.classList.add("demo-off");
+    if(p.motion === false) document.documentElement.classList.add("motion-off");
+  }catch(e){/* storage unavailable (private mode etc.): defaults apply */}
+})();
+</script>
 </head>
 <body>
 
@@ -639,6 +711,18 @@
         <circle cx="12" cy="10.4" r="2.4"/>
       </g>
     </symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24">
+      <path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13.5 5.5 20 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M9.6 6.2C6.4 7.8 4.6 10.3 4.6 13.6c0 2.5 1.7 4.2 3.9 4.2 2 0 3.5-1.5 3.5-3.4 0-1.8-1.3-3.2-3.1-3.4.3-1.4 1.2-2.5 2.6-3.3zm9.4 0c-3.2 1.6-5 4.1-5 7.4 0 2.5 1.7 4.2 3.9 4.2 2 0 3.5-1.5 3.5-3.4 0-1.8-1.3-3.2-3.1-3.4.3-1.4 1.2-2.5 2.6-3.3z"/>
+    </symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24">
       <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
         <rect x="3.6" y="3.6" width="16.8" height="16.8" rx="4.8"/>
@@ -664,6 +748,7 @@
         <a href="#price">料金</a>
         <a href="#cast">キャスト</a>
         <a href="#event">イベント</a>
+        <a href="#voice">口コミ</a>
         <a href="#access">アクセス</a>
         <a class="recruit" href="#recruit">求人</a>
       </nav>
@@ -710,7 +795,7 @@
       </div>
       <div class="pb-ctas">
         <a class="btn btn-white" href="#coupon">クーポンを見る</a>
-        <a class="btn btn-black" href="#access">今夜行く → アクセス</a>
+        <a class="btn btn-black" href="#access">今夜行く<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>アクセス</a>
       </div>
     </div>
   </div>
@@ -779,36 +864,70 @@
         <div class="sim-row">
           <span class="lab">SET（50分）<small>¥3,600／SET</small></span>
           <span class="stepper">
-            <button type="button" data-sim="set" data-d="-1" aria-label="SETを減らす">−</button>
+            <button type="button" data-sim="set" data-d="-1" aria-label="SETを減らす"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
             <output id="simSet">1</output>
-            <button type="button" data-sim="set" data-d="1" aria-label="SETを増やす">＋</button>
+            <button type="button" data-sim="set" data-d="1" aria-label="SETを増やす"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
           </span>
         </div>
         <div class="sim-row">
           <span class="lab">延長（25分）<small>¥2,400／回</small></span>
           <span class="stepper">
-            <button type="button" data-sim="ext" data-d="-1" aria-label="延長を減らす">−</button>
+            <button type="button" data-sim="ext" data-d="-1" aria-label="延長を減らす"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
             <output id="simExt">0</output>
-            <button type="button" data-sim="ext" data-d="1" aria-label="延長を増やす">＋</button>
+            <button type="button" data-sim="ext" data-d="1" aria-label="延長を増やす"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
           </span>
         </div>
         <div class="sim-row">
           <span class="lab">スタッフドリンク<small>¥1,200〜／杯</small></span>
           <span class="stepper">
-            <button type="button" data-sim="drink" data-d="-1" aria-label="スタッフドリンクを減らす">−</button>
+            <button type="button" data-sim="drink" data-d="-1" aria-label="スタッフドリンクを減らす"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
             <output id="simDrink">0</output>
-            <button type="button" data-sim="drink" data-d="1" aria-label="スタッフドリンクを増やす">＋</button>
+            <button type="button" data-sim="drink" data-d="1" aria-label="スタッフドリンクを増やす"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
           </span>
         </div>
         <div class="sim-row">
           <span class="lab">ダーツ<small>¥100／回</small></span>
           <span class="stepper">
-            <button type="button" data-sim="darts" data-d="-1" aria-label="ダーツを減らす">−</button>
+            <button type="button" data-sim="darts" data-d="-1" aria-label="ダーツを減らす"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
             <output id="simDarts">0</output>
-            <button type="button" data-sim="darts" data-d="1" aria-label="ダーツを増やす">＋</button>
+            <button type="button" data-sim="darts" data-d="1" aria-label="ダーツを増やす"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
           </span>
         </div>
-        <p class="sim-coupon-label">クーポン（併用不可）</p>
+        <div class="sim-cond">
+          <p class="sim-cond-label">ご来店の条件<span style="color:var(--faint);font-weight:500;font-size:12.5px">（クーポンの可否を判定します）</span></p>
+          <div class="cond-grid">
+            <label class="cond-field">曜日
+              <select id="condDow">
+                <option value="1">月曜</option>
+                <option value="2">火曜</option>
+                <option value="3">水曜</option>
+                <option value="4">木曜</option>
+                <option value="5">金曜</option>
+                <option value="6">土曜</option>
+                <option value="0">日曜</option>
+              </select>
+            </label>
+            <label class="cond-field">来店時刻
+              <select id="condTime">
+                <option value="19">19:00</option>
+                <option value="20" selected>20:00</option>
+                <option value="21">21:00</option>
+                <option value="22">22:00</option>
+                <option value="22.5">22:30</option>
+                <option value="23">23:00</option>
+                <option value="23.5">23:30</option>
+                <option value="24">24:00以降</option>
+              </select>
+            </label>
+          </div>
+          <div class="cond-toggles" role="group" aria-label="来店条件の切り替え">
+            <button type="button" id="condFirst" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>初めての来店</button>
+            <button type="button" id="condIg" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg>Instagramフォロー画面あり</button>
+            <button type="button" id="condRain" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-rain"/></svg>雨の日</button>
+          </div>
+          <p class="cond-msg" id="condMsg" aria-live="polite"></p>
+        </div>
+        <p class="sim-coupon-label">クーポン（併用不可・初回のみ利用可）</p>
         <div class="coupon-pills" role="group" aria-label="クーポン選択">
           <button type="button" data-coupon="none" aria-pressed="true">使わない</button>
           <button type="button" data-coupon="first" aria-pressed="false">初回1SET ¥2,000</button>
@@ -1058,21 +1177,52 @@
         </div>
       </div>
     </div>
-    <h3 class="event-head reveal"><svg class="ic" aria-hidden="true"><use href="#i-clover"/></svg> これまでのイベント</h3>
+    <h3 class="event-head reveal"><svg class="ic" aria-hidden="true"><use href="#i-clover"/></svg> イベント情報</h3>
     <ul class="event-list reveal">
-      <li><span class="when">12月21日〜25日</span><span><svg class="ic" aria-hidden="true"><use href="#i-tree"/></svg> <span class="ph">クリスマスイベント —</span><span class="ph">可愛いサンタの</span><span class="ph">コスプレで</span><span class="ph">お迎えしました</span></span></li>
-      <li><span class="when">11月</span><span><span class="ph">冬のデート服イベント —</span><span class="ph">いつもとひと味違う</span><span class="ph">デート服で</span><span class="ph">お迎えします／</span><span class="ph">猫耳コス・</span><span class="ph">メイドコスイベント</span></span></li>
-      <li><span class="when">9月</span><span><span class="ph">1st Anniversary 抽選会 —</span><span class="ph">豪華賞品が当たる</span><span class="ph">周年イベントを</span><span class="ph">開催しました</span></span></li>
-      <li><span class="when">4月</span><span><span class="ph">パジャマイベント —</span><span class="ph">季節ごとの</span><span class="ph">コスプレイベントが</span><span class="ph">クローバーの</span><span class="ph">名物です</span></span></li>
-      <li><span class="when">随時</span><span><span class="ph">ドレスイベントほか。</span><span class="ph">最新イベントは</span><span class="ph">Instagramで</span><span class="ph">お知らせしています</span></span></li>
+      <li class="next"><span class="when">次回イベント</span><span><span class="ph">次回開催日は</span><span class="ph">Instagramで</span><span class="ph">お知らせしています。</span><span class="ph">季節ごとの</span><span class="ph">コスプレイベントが</span><span class="ph">クローバーの名物です。</span></span></li>
+      <li><span class="when">随時</span><span><span class="ph">ドレスイベントほか。</span><span class="ph">最新イベントは</span><span class="ph">Instagramで</span><span class="ph">ご確認ください</span></span></li>
+      <li><span class="when">12月21日〜25日</span><span><svg class="ic" aria-hidden="true"><use href="#i-tree"/></svg> <span class="ph">クリスマスイベント —</span><span class="ph">可愛いサンタの</span><span class="ph">コスプレで</span><span class="ph">お迎えしました</span> <span class="done">開催済み</span></span></li>
+      <li><span class="when">11月</span><span><span class="ph">冬のデート服イベント —</span><span class="ph">いつもとひと味違う</span><span class="ph">デート服で</span><span class="ph">お迎えしました／</span><span class="ph">猫耳コス・</span><span class="ph">メイドコスイベント</span> <span class="done">開催済み</span></span></li>
+      <li><span class="when">9月</span><span><span class="ph">1st Anniversary 抽選会 —</span><span class="ph">豪華賞品が当たる</span><span class="ph">周年イベントを</span><span class="ph">開催しました</span> <span class="done">開催済み</span></span></li>
+      <li><span class="when">4月</span><span><span class="ph">パジャマイベント —</span><span class="ph">季節ごとの</span><span class="ph">コスプレイベントを</span><span class="ph">開催しました</span> <span class="done">開催済み</span></span></li>
     </ul>
     <p class="note reveal"><span class="ph">イベント内容は</span><span class="ph">公式Instagram・</span><span class="ph">ポケパラの</span><span class="ph">掲載実績より。</span><span class="ph">次回開催日は</span><span class="ph">Instagramで</span><span class="ph">ご確認ください。</span></p>
+  </section>
+
+  <!-- VOICE: summaries of published reviews (no invented ratings or names) -->
+  <section id="voice" class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label"><span class="idx">05</span>VOICE</p>
+      <h2><span class="nb">口コミで</span><span class="pink nb">言われていること</span></h2>
+      <p><span class="ph">掲載レビュー・口コミで</span><span class="ph">評価されている点を、</span><span class="ph">そのまままとめました。</span><span class="ph">原文は出典ページで</span><span class="ph">ご覧いただけます。</span></p>
+    </div>
+    <div class="voice-grid">
+      <article class="voice-card reveal">
+        <svg class="ic" aria-hidden="true"><use href="#i-quote"/></svg>
+        <p class="voice-quote"><span class="ph">「自動延長じゃ</span><span class="ph">ないところ」が</span><span class="ph">評価されています</span></p>
+        <p><span class="ph">料金は</span><span class="ph">総額で先出し。</span><span class="ph">上のシミュレーターで</span><span class="ph">目安を</span><span class="ph">先に確認できます。</span></p>
+        <p class="voice-src">出典：夜遊びショコラ掲載レビュー</p>
+      </article>
+      <article class="voice-card reveal">
+        <svg class="ic" aria-hidden="true"><use href="#i-quote"/></svg>
+        <p class="voice-quote"><span class="ph">「カラオケ</span><span class="ph">歌いたい放題」が</span><span class="ph">好評です</span></p>
+        <p><span class="ph">カラオケは</span><span class="ph">追加料金なしで</span><span class="ph">無料。</span><span class="ph">ダーツは1回¥100で、</span><span class="ph">キャストとの対戦も</span><span class="ph">楽しめます。</span></p>
+        <p class="voice-src">出典：掲載口コミ</p>
+      </article>
+      <article class="voice-card reveal">
+        <svg class="ic" aria-hidden="true"><use href="#i-quote"/></svg>
+        <p class="voice-quote"><span class="ph">21時頃は満席、</span><span class="ph">23時頃に</span><span class="ph">落ち着く</span></p>
+        <p><span class="ph">混雑の目安として</span><span class="ph">口コミに</span><span class="ph">挙がっています。</span><span class="ph">23時までの来店は</span><span class="ph">クーポンで</span><span class="ph">お得にもなります。</span></p>
+        <p class="voice-src">出典：掲載口コミ</p>
+      </article>
+    </div>
+    <p class="note reveal"><span class="ph">口コミは</span><span class="ph">掲載サイトの</span><span class="ph">レビュー・口コミの要約です。</span><a href="https://town-night.jp/kanagawa/a_326/shop/009062/" target="_blank" rel="noopener" style="color:#ff8fbe">夜遊びショコラの店舗ページ</a><span class="ph">で原文を</span><span class="ph">ご確認ください。</span></p>
   </section>
 
   <!-- ACCESS -->
   <section id="access" class="wrap">
     <div class="sec-head reveal">
-      <p class="sec-label"><span class="idx">05</span>ACCESS</p>
+      <p class="sec-label"><span class="idx">06</span>ACCESS</p>
       <h2><span class="nb">溝の口駅北口から</span><span class="pink nb">徒歩3分</span></h2>
       <p><span class="ph">溝の口で</span><span class="ph">熱いお店といえば</span><span class="ph">『GIRLS BAR CLOVER』！！</span><span class="ph">アクセス抜群です。</span></p>
     </div>
@@ -1087,6 +1237,7 @@
           <li><span class="k">料金</span><span class="v">1SET 50分 ¥3,600<small><span class="ph">税・サービス込／</span><span class="ph">初回¥2,000</span><span class="ph">クーポンあり</span></small></span></li>
           <li><span class="k">支払い</span><span class="v">カード可</span></li>
         </ul>
+        <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=35.5996069%2C139.6134158" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="nb">Googleマップで</span><span class="nb">場所を見る</span><svg class="ic" aria-hidden="true"><use href="#i-external"/></svg></a>
       </div>
       <div class="access-card reveal">
         <h3><svg class="ic" aria-hidden="true"><use href="#i-clover"/></svg> ご来店前にチェック</h3>
@@ -1170,7 +1321,7 @@
       <li><span class="ph">店内の画像は</span><span class="ph">イメージイラスト、</span><span class="ph">キャストの画像は</span><span class="ph">DEMOイメージ</span><span class="ph">（実キャストの</span><span class="ph">写真ではありません）です。</span><span class="ph">写真未登録の</span><span class="ph">キャストは</span><span class="ph">NO IMAGE表示に</span><span class="ph">なります。</span><span class="ph">実際の写真は</span><span class="ph">ポケパラ・</span><span class="ph">Instagramで</span><span class="ph">ご覧ください。</span></li>
     </ul>
   </div>
-  <p class="small"><span class="ph">このページは</span><span class="ph">デザインパターン2</span><span class="ph">「ピンク・ショット」の</span><span class="ph">提案用プロトタイプです。</span><span class="ph">20歳未満の方の</span><span class="ph">入店・飲酒は</span><span class="ph">できません。</span></p>
+  <p class="small"><span class="ph">20歳未満の方の</span><span class="ph">入店・飲酒は</span><span class="ph">できません。</span></p>
 </footer>
 
 <nav class="bottom-bar" aria-label="クイックメニュー">
@@ -1178,6 +1329,7 @@
     <a href="#coupon">クーポン</a>
     <a href="#price">料金</a>
     <a href="#cast">キャスト</a>
+    <a href="#event">イベント</a>
     <a class="go" href="#access">今夜行く</a>
   </div>
 </nav>
@@ -1185,6 +1337,28 @@
 <script>
 (function(){
   "use strict";
+
+  /* Toggle preferences (background motion, demo images, simulator
+     conditions, coupon choice) persist across reloads on this device.
+     The key is pattern-specific: the pattern sites share one origin. */
+  var PREF_KEY = "clover-pattern2-toggle-prefs-v1";
+  var prefs = {};
+  try{
+    var parsedPrefs = JSON.parse(window.localStorage.getItem(PREF_KEY) || "{}");
+    if(parsedPrefs && typeof parsedPrefs === "object") prefs = parsedPrefs;
+  }catch(e){/* storage unavailable: session-only toggles */}
+  function prefBool(key, fallback){
+    return typeof prefs[key] === "boolean" ? prefs[key] : fallback;
+  }
+  function savePref(key, value){
+    try{ /* re-read first so another tab's choices are not clobbered */
+      var current = JSON.parse(window.localStorage.getItem(PREF_KEY) || "{}");
+      if(current && typeof current === "object") prefs = current;
+    }catch(e){}
+    prefs[key] = value;
+    try{ window.localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); }catch(e){}
+  }
+
   var days = ["日","月","火","水","木","金","土"];
 
   /* open-now status (JST, opens 19:00; Monday shown as closed per Pokepara listing) */
@@ -1213,7 +1387,8 @@
   setInterval(updateStatus, 60000);
 
   /* budget simulator — tax/service-inclusive unit prices */
-  var sim = { set:1, ext:0, drink:0, darts:0, coupon:"none" };
+  var sim = { set:1, ext:0, drink:0, darts:0,
+    coupon: ["none","first","rain","early"].indexOf(prefs.coupon) >= 0 ? prefs.coupon : "none" };
   var outs = {
     set: document.getElementById("simSet"),
     ext: document.getElementById("simExt"),
@@ -1242,24 +1417,105 @@
     });
   });
   var pills = document.querySelectorAll("[data-coupon]");
+  /* coupon eligibility, judged from the visitor's stated conditions.
+     Page rules: first visit only, no combining; first SET ¥2,000 needs
+     Mon/Tue or an Instagram follow screen; rain / before-23:00 as named. */
+  var cond = { dow: null, time: 20,
+    first: prefBool("condFirst", true), ig: prefBool("condIg", true), rain: prefBool("condRain", false) };
+  var dowEl = document.getElementById("condDow");
+  var timeEl = document.getElementById("condTime");
+  var condMsg = document.getElementById("condMsg");
+  if(dowEl){
+    var jstNow = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"}));
+    cond.dow = jstNow.getDay();
+    dowEl.value = String(cond.dow);
+  }
+  function eligibility(){
+    var reasons = { first: [], rain: [], early: [] };
+    if(!cond.first){
+      reasons.first.push("初回のみ利用可");
+      reasons.rain.push("初回のみ利用可");
+      reasons.early.push("初回のみ利用可");
+    }
+    if(cond.dow !== 1 && cond.dow !== 2 && !cond.ig){
+      reasons.first.push("月火限定、またはInstagramフォロー画面の提示が必要");
+    }
+    if(!cond.rain) reasons.rain.push("雨の日のみ");
+    if(cond.time > 23) reasons.early.push("23時までのご来店のみ");
+    return reasons;
+  }
+  function applyConditions(){
+    var reasons = eligibility();
+    var notes = [];
+    pills.forEach(function(pill){
+      var key = pill.getAttribute("data-coupon");
+      if(key === "none") return;
+      var ok = reasons[key].length === 0;
+      pill.disabled = !ok;
+      pill.setAttribute("aria-disabled", String(!ok));
+      if(!ok){
+        var name = key === "first" ? "初回クーポン" : key === "rain" ? "雨の日クーポン" : "23時までクーポン";
+        notes.push(name + "は使えません（" + reasons[key].join("・") + "）");
+        if(sim.coupon === key) sim.coupon = "none";
+      }
+    });
+    pills.forEach(function(p){
+      p.setAttribute("aria-pressed", String(p.getAttribute("data-coupon") === sim.coupon));
+    });
+    if(cond.dow === 1){
+      notes.unshift("<b>月曜は定休日と掲載されています</b>（「月火限定」クーポンとの矛盾は確認中）。月曜の営業・適用可否は店舗へご確認ください");
+    }
+    condMsg.innerHTML = notes.length ? notes.join("。") + "。" : "選択中の条件では、3つのクーポンすべてが利用可能です（併用はできません）。";
+    renderSim();
+  }
   pills.forEach(function(pill){
     pill.addEventListener("click", function(){
-      pills.forEach(function(p){ p.setAttribute("aria-pressed","false"); });
-      pill.setAttribute("aria-pressed","true");
+      if(pill.disabled) return;
       sim.coupon = pill.getAttribute("data-coupon");
+      pills.forEach(function(p){
+        p.setAttribute("aria-pressed", String(p === pill));
+      });
+      savePref("coupon", sim.coupon);
       renderSim();
     });
   });
-  renderSim();
+  [["condFirst","first"],["condIg","ig"],["condRain","rain"]].forEach(function(pair){
+    var btn = document.getElementById(pair[0]);
+    if(!btn) return;
+    btn.setAttribute("aria-pressed", String(cond[pair[1]]));
+    btn.addEventListener("click", function(){
+      cond[pair[1]] = !cond[pair[1]];
+      btn.setAttribute("aria-pressed", String(cond[pair[1]]));
+      applyConditions();
+      savePref(pair[0], cond[pair[1]]);
+      savePref("coupon", sim.coupon); /* eligibility may have cleared it */
+    });
+  });
+  if(dowEl) dowEl.addEventListener("change", function(){
+    cond.dow = parseInt(dowEl.value, 10);
+    applyConditions();
+  });
+  if(timeEl) timeEl.addEventListener("change", function(){
+    cond.time = parseFloat(timeEl.value);
+    applyConditions();
+  });
+  applyConditions();
 
   /* demo cast images on/off (off = every cast shows the NO IMAGE logo panel) */
   var demoToggle = document.getElementById("demoToggle");
   var demoState = document.getElementById("demoState");
+  var demoOn = prefBool("demo", true);
+  function setDemo(on){
+    demoOn = on;
+    document.documentElement.classList.toggle("demo-off", !on);
+    if(demoToggle) demoToggle.setAttribute("aria-pressed", String(on));
+    if(demoState) demoState.textContent = on ? "ON" : "OFF";
+  }
+  setDemo(demoOn);
   if(demoToggle){
     demoToggle.addEventListener("click", function(){
-      var off = document.body.classList.toggle("demo-off");
-      demoToggle.setAttribute("aria-pressed", String(!off));
-      demoState.textContent = off ? "OFF" : "ON";
+      setDemo(!demoOn);
+      savePref("demo", demoOn);
     });
   }
 
@@ -1269,7 +1525,7 @@
   var motionToggle = document.getElementById("motionToggle");
   var motionState = document.getElementById("motionState");
   var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var motionOn = !prefersReduced;
+  var motionOn = prefBool("motion", !prefersReduced);
   var rafId = null, particles = [], W = 0, H = 0;
   var COLORS = ["255,62,165","201,162,39","224,32,46","255,143,152","232,207,126"];
 
@@ -1344,6 +1600,7 @@
     motionToggle.setAttribute("aria-pressed", String(on));
     motionState.textContent = on ? "ON" : "OFF";
     canvas.classList.toggle("is-off", !on);
+    document.documentElement.classList.toggle("motion-off", !on);
     if(on && rafId === null && !document.hidden){
       rafId = requestAnimationFrame(frame);
     }
@@ -1356,7 +1613,7 @@
   sizeCanvas();
   seedParticles();
   setMotion(motionOn);
-  motionToggle.addEventListener("click", function(){ setMotion(!motionOn); });
+  motionToggle.addEventListener("click", function(){ setMotion(!motionOn); savePref("motion", motionOn); });
   var resizeTimer = null;
   window.addEventListener("resize", function(){
     clearTimeout(resizeTimer);
