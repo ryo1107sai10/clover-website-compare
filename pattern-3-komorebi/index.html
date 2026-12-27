@@ -960,38 +960,66 @@ body.motion-off .hero-neon{animation:none}
 .bottom-bar a{font-size:10.5px;padding:2px 1px}
 
 /* ============================================================
-   Shop logo lockup — read from the supplied logo image.
-   GIRLS BAR: same serif, regular weight, near-natural tracking
-   (not wide-tracked), centred over CLOVER; cap height is
-   0.22x of CLOVER. CLOVER: regular weight, 0.02em tracking.
-   Emblem: single interlaced gold line-work inside the O,
-   0.52x of cap height (= 0.36em), centred in the O counter,
-   antique gold #c8a15c, flat (no glow).
+   Shop logo lockup — re-measured pixel by pixel from the
+   supplied logo image (CLOVER ink 794x133px there):
+   - GIRLS BAR ink is 308px wide = 0.39x the CLOVER width and
+     its cap height is 0.21x CLOVER's, with wide tracking
+     between the letters (the earlier 0.05em tracking made it
+     only 0.30x as wide and it read as a small caption, not
+     part of the logo). 0.29em tracking + text-indent of the
+     same amount (so the trailing tracking does not pull it
+     off centre) reproduces the measured width.
+   - The gold emblem ink is 69px tall = 0.52x the cap height.
+     The SVG path only fills ~91% of its viewBox and Cinzel's
+     cap height is 0.70em, so the box must be 0.40em, not
+     0.36em (which left the O counter looking empty).
+   - The gap between GIRLS BAR and CLOVER is 0.21x cap height.
+   Centring is calibrated to Cinzel's own metrics, verified
+   by rendering the real font at 200px (emblem centre landed
+   within 0.5px of the O ink centre): Cinzel ascent/descent
+   are 976/-372, so at line-height:1 the baseline sits
+   0.802em below the O span's top; the O ink (-14..714)
+   centres 0.35em above the baseline, i.e. 0.048em above
+   the span centre, and 0.008em right of the advance centre
+   (ink 63..805 on an 852 advance). The O span carries no
+   letter-spacing of its own (repaid as margin-right), so
+   its box is exactly the glyph advance. line-height:1 on
+   the O span keeps this geometry identical in the header,
+   hero, footer and NO IMAGE lockups.
+   WARNING: do not recalibrate this against a fallback serif.
+   A previous pass measured a render where the web font had
+   not loaded and nudged the emblem 0.055em DOWN; with Cinzel
+   actually loaded that left it ~0.10em below centre on real
+   devices, which is what the shop reported. In any render
+   without Cinzel the emblem will look high — that is the
+   fallback's metrics, not an error here.
    ============================================================ */
 :root{--logo-gold:#c8a15c}
-.logo-main{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:400;
+.logo-main{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:500;
   letter-spacing:.02em;color:#fff}
+.logo-o{line-height:1;letter-spacing:0;margin-right:.02em}
 .logo-o .clover-in,.hero h1 .clover .logo-o .clover-in{
-  width:.36em;height:.36em;top:50%;color:var(--logo-gold);filter:none}
+  width:.40em;height:.40em;left:calc(50% + .008em);top:calc(50% - .048em);
+  color:var(--logo-gold);filter:none}
 .wordmark{text-align:center;font-size:29px;line-height:1}
-.wordmark small{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:400;
-  font-size:.22em;letter-spacing:.05em;color:#fff;margin-bottom:.32em}
-.wordmark b{font-size:1em;font-weight:400;letter-spacing:.02em}
+.wordmark small{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:500;
+  font-size:.26em;letter-spacing:.24em;text-indent:.24em;line-height:1;
+  transform:translateX(.09em);color:#fff;margin-bottom:.02em}
+.wordmark b{font-size:1em;font-weight:500;letter-spacing:.02em}
 footer .wordmark{font-size:34px;display:inline-block}
 footer .wordmark b{font-size:1em}
 @media(max-width:640px){.wordmark{font-size:25px}}
-.hero h1 .girls{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:400;
-  font-size:clamp(13px,2.83vw,31px);letter-spacing:.05em;color:#fff;
-  text-align:center}
-.hero h1 .clover{font-weight:400;letter-spacing:.02em;color:#fff;margin-top:.04em}
-.no-image .ni-small{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:400;
-  font-size:clamp(8px,2vw,10px);letter-spacing:.05em;color:#fff}
+.hero h1 .girls{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:500;
+  font-size:clamp(14px,3vw,32px);letter-spacing:.29em;text-indent:.29em;
+  line-height:1;transform:translateX(.09em);color:#fff;text-align:center}
+.hero h1 .clover{font-weight:500;letter-spacing:.02em;color:#fff;margin-top:0}
+.no-image .ni-small{font-family:"Cinzel","Shippori Mincho B1",serif;font-weight:500;
+  font-size:clamp(9px,2.2vw,11px);letter-spacing:.26em;text-indent:.26em;
+  line-height:1;transform:translateX(.09em);color:#fff}
+.no-image .ni-logo{line-height:1;margin-top:2px}
 
 /* ============================================================
-   Fix: emblem centring + hero text overlap (mobile report).
-   Measured on renders: the gold emblem sat ~0.055em above and
-   ~0.01em right of the O counter centre (top:50% is the line
-   box centre, not the cap-height centre), so nudge it down/left.
+   Fix: hero text overlap (mobile report).
    The hero copy and hero bottom were both absolutely positioned
    over a fixed-height scene, so on short/narrow screens the
    price block covered the meta pills; the neon script also sat
@@ -999,8 +1027,6 @@ footer .wordmark b{font-size:1em}
    an absolute scene: copy, then bottom block pushed down with
    margin-top:auto, and the hero grows instead of overlapping.
    ============================================================ */
-.logo-o .clover-in,.hero h1 .clover .logo-o .clover-in{
-  left:calc(50% - .01em);top:calc(50% + .055em)}
 .hero{display:flex;flex-direction:column;min-height:min(92svh,820px)}
 .hero-scene{position:absolute;inset:0;width:100%;height:100%;min-height:0}
 .hero-copy{position:relative;inset:auto;width:100%;flex:none}
@@ -1016,13 +1042,16 @@ footer .wordmark b{font-size:1em}
   .hero-bottom{padding-bottom:28px}
 }
 @media(max-width:640px){
-  .hero-copy{padding-top:26px}
-  .hero h1{margin-top:18px}
+  /* shorter hero so the CTA row clears the fixed bottom bar
+     on the first screen instead of sitting underneath it */
+  .hero{min-height:min(86svh,820px)}
+  .hero-copy{padding-top:20px}
+  .hero h1{margin-top:12px}
   .hero-lead{margin-top:18px}
   .hero-lead::before{margin-bottom:12px}
   .hero-meta{margin-top:14px}
   .hero-meta>span{padding:5px 11px}
-  .hero-bottom{padding-top:38px}
+  .hero-bottom{padding-top:26px}
   .hero-bottom-in{gap:12px 18px}
 }
 </style>
